@@ -977,7 +977,7 @@
    "col": "H",
    "row": 37,
    "undated": true,
-   "memo": "N포인트 적립 +233,269",
+   "memo": "N포인트 적립 +233,286",
    "dirty": true,
    "dirtyCells": [
     "I37"
@@ -990,7 +990,7 @@
    "col": "H",
    "row": 38,
    "undated": true,
-   "memo": "N포인트 사용 -165,301",
+   "memo": "N포인트 사용 -173,927",
    "dirty": true,
    "dirtyCells": [
     "I38"
@@ -1918,6 +1918,286 @@
     "AF28"
    ],
    "memo": "메가커피"
+  },
+  {
+   "date": "2026-11-18",
+   "side": "mom",
+   "cat": "커피,티",
+   "col": "AE",
+   "row": 20,
+   "amount": 19274,
+   "dirty": true,
+   "dirtyCells": [
+    "AE20",
+    "AF20"
+   ],
+   "memo": "카페녹다"
+  },
+  {
+   "date": "2026-11-21",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 23,
+   "amount": 13000,
+   "dirty": true,
+   "dirtyCells": [
+    "S23",
+    "T23"
+   ],
+   "memo": "배민 배달주문"
+  },
+  {
+   "date": "2026-11-22",
+   "side": "mom",
+   "cat": "간식",
+   "col": "U",
+   "row": 24,
+   "amount": 17000,
+   "dirty": true,
+   "dirtyCells": [
+    "U24",
+    "V24"
+   ],
+   "memo": "배민 배달주문"
+  },
+  {
+   "date": "2026-11-23",
+   "side": "mom",
+   "cat": "커피,티",
+   "col": "AG",
+   "row": 25,
+   "amount": 4000,
+   "dirty": true,
+   "dirtyCells": [
+    "AG25",
+    "AH25"
+   ],
+   "memo": "메가커피"
+  },
+  {
+   "date": "2026-11-23",
+   "side": "mom",
+   "cat": "이외",
+   "col": "AK",
+   "row": 25,
+   "amount": 8500,
+   "dirty": true,
+   "dirtyCells": [
+    "AK25",
+    "AL25"
+   ],
+   "memo": "참사랑약국"
+  },
+  {
+   "date": "2026-11-26",
+   "side": "mom",
+   "cat": "간식",
+   "col": "U",
+   "row": 28,
+   "amount": 38100,
+   "dirty": true,
+   "dirtyCells": [
+    "U28",
+    "V28"
+   ],
+   "memo": "오소리 파이클럽"
+  },
+  {
+   "date": "2026-11-26",
+   "side": "mom",
+   "cat": "차량",
+   "col": "AA",
+   "row": 28,
+   "amount": 4800,
+   "dirty": true,
+   "dirtyCells": [
+    "AA28",
+    "AB28"
+   ],
+   "memo": "아이파킹"
+  },
+  {
+   "date": "2026-11-26",
+   "side": "mom",
+   "cat": "이외",
+   "col": "AK",
+   "row": 28,
+   "amount": 500,
+   "dirty": true,
+   "dirtyCells": [
+    "AK28",
+    "AL28"
+   ],
+   "memo": "서초구청"
+  },
+  {
+   "date": "2026-11-27",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 29,
+   "amount": 20000,
+   "dirty": true,
+   "dirtyCells": [
+    "S29",
+    "T29"
+   ],
+   "memo": "배민 배달주문"
+  },
+  {
+   "date": "2026-11-28",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 30,
+   "amount": 10780,
+   "dirty": true,
+   "dirtyCells": [
+    "S30",
+    "T30"
+   ],
+   "memo": "쿠팡 셀프 마라샹궈"
+  },
+  {
+   "date": "2026-11-28",
+   "side": "mom",
+   "cat": "점심",
+   "col": "Q",
+   "row": 30,
+   "amount": 14760,
+   "dirty": true,
+   "dirtyCells": [
+    "Q30",
+    "R30"
+   ],
+   "memo": "중앙식자재마트"
+  },
+  {
+   "date": "2026-11-28",
+   "side": "mom",
+   "cat": "간식",
+   "col": "U",
+   "row": 30,
+   "amount": 17500,
+   "dirty": true,
+   "dirtyCells": [
+    "U30",
+    "V30"
+   ],
+   "memo": "배민 배달주문"
+  },
+  {
+   "date": "2026-11-28",
+   "side": "mom",
+   "cat": "차량",
+   "col": "AA",
+   "row": 30,
+   "amount": 10000,
+   "dirty": true,
+   "dirtyCells": [
+    "AA30",
+    "AB30"
+   ],
+   "memo": "주차권"
+  },
+  {
+   "date": "2026-11-28",
+   "side": "mom",
+   "cat": "이외",
+   "col": "AK",
+   "row": 30,
+   "amount": 28000,
+   "dirty": true,
+   "dirtyCells": [
+    "AK30",
+    "AL30"
+   ],
+   "memo": "살롱드수"
+  },
+  {
+   "date": "2026-11-28",
+   "side": "me",
+   "cat": "생필품, 이동",
+   "col": "H",
+   "row": 30,
+   "amount": 1750,
+   "dirty": true,
+   "dirtyCells": [
+    "H30",
+    "I30"
+   ],
+   "memo": "티머니GO"
+  },
+  {
+   "date": "2026-11-29",
+   "side": "mom",
+   "cat": "점심",
+   "col": "Q",
+   "row": 31,
+   "amount": 21940,
+   "dirty": true,
+   "dirtyCells": [
+    "Q31",
+    "R31"
+   ],
+   "memo": "요기요 치킨마크니 커리덮밥"
+  },
+  {
+   "date": "2026-11-29",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 31,
+   "amount": 18800,
+   "dirty": true,
+   "dirtyCells": [
+    "S31",
+    "T31"
+   ],
+   "memo": "쿠팡 두가지 고르는죽"
+  },
+  {
+   "date": "2026-11-29",
+   "side": "mom",
+   "cat": "간식",
+   "col": "U",
+   "row": 31,
+   "amount": 9980,
+   "dirty": true,
+   "dirtyCells": [
+    "U31",
+    "V31"
+   ],
+   "memo": "중앙식자재마트"
+  },
+  {
+   "date": "2026-11-29",
+   "side": "mom",
+   "cat": "차량",
+   "col": "AA",
+   "row": 31,
+   "amount": 80000,
+   "dirty": true,
+   "dirtyCells": [
+    "AA31",
+    "AB31"
+   ],
+   "memo": "주유(서일석유 락성주유소)"
+  },
+  {
+   "date": "2026-11-29",
+   "side": "mom",
+   "cat": "커피,티",
+   "col": "AE",
+   "row": 31,
+   "amount": 2000,
+   "dirty": true,
+   "dirtyCells": [
+    "AE31",
+    "AF31"
+   ],
+   "memo": "메가MGC커피"
   }
  ],
  "extra": {
