@@ -1452,20 +1452,6 @@
    "memo": "쿠팡 시스슈 노트북 백팩"
   },
   {
-   "date": "2026-11-18",
-   "side": "me",
-   "cat": "데이트",
-   "col": "D",
-   "row": 20,
-   "amount": 12439,
-   "dirty": true,
-   "dirtyCells": [
-    "D20",
-    "E20"
-   ],
-   "memo": "롯데월드 종일권 2인 (포인트 63,361 + 카드)"
-  },
-  {
    "date": "2026-11-19",
    "side": "mom",
    "cat": "점심",
@@ -2198,6 +2184,77 @@
     "AF31"
    ],
    "memo": "메가MGC커피"
+  },
+  {
+   "date": "2026-11-27",
+   "side": "me",
+   "cat": "데이트",
+   "col": "D",
+   "row": 29,
+   "amount": 49700,
+   "dirty": true,
+   "dirtyCells": [
+    "D29",
+    "E29"
+   ],
+   "memo": "까우(공주)"
+  },
+  {
+   "date": "2026-11-27",
+   "side": "me",
+   "cat": "데이트",
+   "col": "F",
+   "row": 29,
+   "amount": 21900,
+   "dirty": true,
+   "dirtyCells": [
+    "F29",
+    "G29"
+   ],
+   "memo": "커피인터뷰(공주)"
+  },
+  {
+   "date": "2026-11-26",
+   "side": "me",
+   "cat": "데이트",
+   "col": "D",
+   "row": 28,
+   "amount": 4100,
+   "dirty": true,
+   "dirtyCells": [
+    "D28",
+    "E28"
+   ],
+   "memo": "세븐일레븐(공주)(11.27)",
+   "realDate": "2026-11-27"
+  },
+  {
+   "date": "2026-11-26",
+   "side": "me",
+   "cat": "생필품, 이동",
+   "col": "H",
+   "row": 28,
+   "amount": 3500,
+   "dirty": true,
+   "dirtyCells": [
+    "H28",
+    "I28"
+   ],
+   "memo": "주차(제이에스물산)"
+  },
+  {
+   "date": "2026-11-25",
+   "side": "mom",
+   "cat": "차량",
+   "col": "AA",
+   "row": 27,
+   "amount": 14400,
+   "dirty": true,
+   "dirtyCells": [
+    "AA27",
+    "AB27"
+   ],
+   "memo": "아이파킹 주차비"
   }
  ],
  "extra": {
@@ -2256,6 +2313,10 @@
   [
    "N",
    25
+  ],
+  [
+   "D",
+   20
   ]
  ]
 }
