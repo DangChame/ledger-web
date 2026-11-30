@@ -977,7 +977,7 @@
    "col": "H",
    "row": 37,
    "undated": true,
-   "memo": "N포인트 적립 +233,286",
+   "memo": "N포인트 적립 +233,324",
    "dirty": true,
    "dirtyCells": [
     "I37"
@@ -990,7 +990,7 @@
    "col": "H",
    "row": 38,
    "undated": true,
-   "memo": "N포인트 사용 -173,927",
+   "memo": "N포인트 사용 -203,983",
    "dirty": true,
    "dirtyCells": [
     "I38"
@@ -2255,6 +2255,35 @@
     "AB27"
    ],
    "memo": "아이파킹 주차비"
+  },
+  {
+   "date": "2026-11-30",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 32,
+   "amount": 25342,
+   "dirty": true,
+   "dirtyCells": [
+    "S32",
+    "T32"
+   ],
+   "memo": "요기요 탕짜면"
+  },
+  {
+   "date": "2026-11-26",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 28,
+   "amount": 6750,
+   "dirty": true,
+   "dirtyCells": [
+    "S28",
+    "T28"
+   ],
+   "memo": "버거킹 롱치킨버거 세트 (11.30)",
+   "realDate": "2026-11-30"
   }
  ],
  "extra": {

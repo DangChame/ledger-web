@@ -315,6 +315,32 @@
    "memo": "휴대폰 회선(갤럭시네비",
    "fixed": true,
    "undated": true
+  },
+  {
+   "date": null,
+   "side": "me",
+   "cat": "생필품, 이동",
+   "col": "H",
+   "row": 37,
+   "undated": true,
+   "memo": "N포인트 적립 +0",
+   "dirty": true,
+   "dirtyCells": [
+    "I37"
+   ]
+  },
+  {
+   "date": null,
+   "side": "me",
+   "cat": "생필품, 이동",
+   "col": "H",
+   "row": 38,
+   "undated": true,
+   "memo": "N포인트 사용 -0",
+   "dirty": true,
+   "dirtyCells": [
+    "I38"
+   ]
   }
  ],
  "extra": {
