@@ -327,7 +327,7 @@
    "col": "H",
    "row": 37,
    "undated": true,
-   "memo": "N포인트 적립 +0",
+   "memo": "N포인트 적립 +87",
    "dirty": true,
    "dirtyCells": [
     "I37"
@@ -345,6 +345,48 @@
    "dirtyCells": [
     "I38"
    ]
+  },
+  {
+   "date": "2026-12-01",
+   "side": "mom",
+   "cat": "점심",
+   "col": "Q",
+   "row": 3,
+   "amount": 8600,
+   "dirty": true,
+   "dirtyCells": [
+    "Q3",
+    "R3"
+   ],
+   "memo": "요기요 칠리스 치킨 덮밥"
+  },
+  {
+   "date": "2026-12-01",
+   "side": "mom",
+   "cat": "간식",
+   "col": "U",
+   "row": 3,
+   "amount": 45900,
+   "dirty": true,
+   "dirtyCells": [
+    "U3",
+    "V3"
+   ],
+   "memo": "쿠팡 리터스포트 어드벤트 캘린더"
+  },
+  {
+   "date": "2026-12-01",
+   "side": "mom",
+   "cat": "생필품",
+   "col": "Y",
+   "row": 3,
+   "amount": 990,
+   "dirty": true,
+   "dirtyCells": [
+    "Y3",
+    "Z3"
+   ],
+   "memo": "쿠팡 미니 밀봉 실링기"
   }
  ],
  "extra": {

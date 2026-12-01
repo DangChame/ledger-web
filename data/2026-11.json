@@ -2289,6 +2289,20 @@
    ],
    "memo": "버거킹 롱치킨버거 세트 (11.30)",
    "realDate": "2026-11-30"
+  },
+  {
+   "date": "2026-11-30",
+   "side": "mom",
+   "cat": "차량",
+   "col": "AA",
+   "row": 32,
+   "amount": 24900,
+   "dirty": true,
+   "dirtyCells": [
+    "AA32",
+    "AB32"
+   ],
+   "memo": "아이파킹 주차장"
   }
  ],
  "extra": {
