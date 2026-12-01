@@ -250,10 +250,13 @@
    "cat": "먼슬리페이",
    "col": "L",
    "row": 28,
-   "amount": null,
-   "pending": true,
    "memo": "11월관리비",
-   "fixed": true
+   "fixed": true,
+   "amount": 137730,
+   "dirty": true,
+   "dirtyCells": [
+    "L28"
+   ]
   },
   {
    "date": "2026-12-27",
