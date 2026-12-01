@@ -903,10 +903,15 @@
    "cat": "먼슬리페이",
    "col": "L",
    "row": 28,
-   "amount": null,
-   "pending": true,
-   "memo": "10월관리비",
-   "fixed": true
+   "memo": "10월관리비(11.30)",
+   "fixed": true,
+   "amount": 137730,
+   "dirty": true,
+   "dirtyCells": [
+    "L28",
+    "M28"
+   ],
+   "realDate": "2026-11-30"
   },
   {
    "date": "2026-11-27",

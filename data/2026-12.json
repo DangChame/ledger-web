@@ -252,11 +252,12 @@
    "row": 28,
    "memo": "11월관리비",
    "fixed": true,
-   "amount": 137730,
    "dirty": true,
    "dirtyCells": [
     "L28"
-   ]
+   ],
+   "amount": null,
+   "pending": true
   },
   {
    "date": "2026-12-27",
