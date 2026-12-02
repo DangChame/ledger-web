@@ -327,7 +327,7 @@
    "col": "H",
    "row": 37,
    "undated": true,
-   "memo": "N포인트 적립 +87",
+   "memo": "N포인트 적립 +110",
    "dirty": true,
    "dirtyCells": [
     "I37"
@@ -387,6 +387,34 @@
     "Z3"
    ],
    "memo": "쿠팡 미니 밀봉 실링기"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "mom",
+   "cat": "점심",
+   "col": "Q",
+   "row": 4,
+   "amount": 6640,
+   "dirty": true,
+   "dirtyCells": [
+    "Q4",
+    "R4"
+   ],
+   "memo": "땡겨요"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "mom",
+   "cat": "생필품",
+   "col": "Y",
+   "row": 4,
+   "amount": 8670,
+   "dirty": true,
+   "dirtyCells": [
+    "Y4",
+    "Z4"
+   ],
+   "memo": "크린랩 크린백"
   }
  ],
  "extra": {
