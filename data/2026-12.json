@@ -327,7 +327,7 @@
    "col": "H",
    "row": 37,
    "undated": true,
-   "memo": "N포인트 적립 +110",
+   "memo": "N포인트 적립 +114",
    "dirty": true,
    "dirtyCells": [
     "I37"
@@ -444,6 +444,20 @@
    ],
    "memo": "인형뽑기(엘라스틴 강남역)(12.2)",
    "realDate": "2026-12-02"
+  },
+  {
+   "date": "2026-12-03",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 5,
+   "amount": 20120,
+   "dirty": true,
+   "dirtyCells": [
+    "S5",
+    "T5"
+   ],
+   "memo": "쿠팡 루꼴라"
   }
  ],
  "extra": {
