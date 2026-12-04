@@ -458,6 +458,20 @@
     "T5"
    ],
    "memo": "쿠팡 루꼴라"
+  },
+  {
+   "date": "2026-12-03",
+   "side": "me",
+   "cat": "데이트",
+   "col": "D",
+   "row": 5,
+   "amount": 49900,
+   "dirty": true,
+   "dirtyCells": [
+    "D5",
+    "E5"
+   ],
+   "memo": "쿠팡 테니스 팔찌(선물)"
   }
  ],
  "extra": {
