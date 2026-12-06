@@ -542,6 +542,34 @@
     "I7"
    ],
    "memo": "주차(홍대와이즈파킹)"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 4,
+   "amount": 6900,
+   "dirty": true,
+   "dirtyCells": [
+    "S4",
+    "T4"
+   ],
+   "memo": "군만두(카카오)"
+  },
+  {
+   "date": "2026-12-05",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 7,
+   "amount": 47800,
+   "dirty": true,
+   "dirtyCells": [
+    "S7",
+    "T7"
+   ],
+   "memo": "홍대훠궈(기린식품)"
   }
  ],
  "extra": {
