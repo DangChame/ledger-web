@@ -472,6 +472,76 @@
     "E5"
    ],
    "memo": "쿠팡 테니스 팔찌(선물)"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "mom",
+   "cat": "커피,티",
+   "col": "AE",
+   "row": 4,
+   "amount": 12600,
+   "dirty": true,
+   "dirtyCells": [
+    "AE4",
+    "AF4"
+   ],
+   "memo": "더노벰버라운지"
+  },
+  {
+   "date": "2026-12-04",
+   "side": "mom",
+   "cat": "간식",
+   "col": "U",
+   "row": 6,
+   "amount": 9800,
+   "dirty": true,
+   "dirtyCells": [
+    "U6",
+    "V6"
+   ],
+   "memo": "GS25 관악녹두점"
+  },
+  {
+   "date": "2026-12-05",
+   "side": "mom",
+   "cat": "여가",
+   "col": "AC",
+   "row": 7,
+   "amount": 10000,
+   "dirty": true,
+   "dirtyCells": [
+    "AC7",
+    "AD7"
+   ],
+   "memo": "롯데시네마 홍대입구"
+  },
+  {
+   "date": "2026-12-06",
+   "side": "mom",
+   "cat": "점심",
+   "col": "Q",
+   "row": 8,
+   "amount": 9100,
+   "dirty": true,
+   "dirtyCells": [
+    "Q8",
+    "R8"
+   ],
+   "memo": "버거킹(비케이알)"
+  },
+  {
+   "date": "2026-12-05",
+   "side": "me",
+   "cat": "생필품, 이동",
+   "col": "H",
+   "row": 7,
+   "amount": 1000,
+   "dirty": true,
+   "dirtyCells": [
+    "H7",
+    "I7"
+   ],
+   "memo": "주차(홍대와이즈파킹)"
   }
  ],
  "extra": {
