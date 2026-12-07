@@ -640,6 +640,48 @@
     "AF9"
    ],
    "memo": "메가MGC커피"
+  },
+  {
+   "date": "2026-12-04",
+   "side": "me",
+   "cat": "데이트",
+   "col": "D",
+   "row": 6,
+   "amount": 24590,
+   "dirty": true,
+   "dirtyCells": [
+    "D6",
+    "E6"
+   ],
+   "memo": "에이블리(하은 선물)"
+  },
+  {
+   "date": "2026-12-05",
+   "side": "me",
+   "cat": "데이트",
+   "col": "D",
+   "row": 7,
+   "amount": 105000,
+   "dirty": true,
+   "dirtyCells": [
+    "D7",
+    "E7"
+   ],
+   "memo": "100일 커플링"
+  },
+  {
+   "date": "2026-12-07",
+   "side": "me",
+   "cat": "먼슬리페이",
+   "col": "L",
+   "row": 9,
+   "amount": 7300,
+   "dirty": true,
+   "dirtyCells": [
+    "L9",
+    "M9"
+   ],
+   "memo": "제미니 구독"
   }
  ],
  "extra": {
