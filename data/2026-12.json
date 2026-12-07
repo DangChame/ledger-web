@@ -340,7 +340,7 @@
    "col": "H",
    "row": 38,
    "undated": true,
-   "memo": "N포인트 사용 -0",
+   "memo": "N포인트 사용 -27,961",
    "dirty": true,
    "dirtyCells": [
     "I38"
@@ -570,6 +570,76 @@
     "T7"
    ],
    "memo": "홍대훠궈(기린식품)"
+  },
+  {
+   "date": "2026-12-06",
+   "side": "mom",
+   "cat": "간식",
+   "col": "U",
+   "row": 8,
+   "amount": 15500,
+   "dirty": true,
+   "dirtyCells": [
+    "U8",
+    "V8"
+   ],
+   "memo": "쿠팡이츠 요거트아이스크림"
+  },
+  {
+   "date": "2026-12-06",
+   "side": "mom",
+   "cat": "간식",
+   "col": "W",
+   "row": 8,
+   "amount": 15200,
+   "dirty": true,
+   "dirtyCells": [
+    "W8",
+    "X8"
+   ],
+   "memo": "요기요 치즈케익 딸기 크레페"
+  },
+  {
+   "date": "2026-12-07",
+   "side": "me",
+   "cat": "여가,식비정산",
+   "col": "J",
+   "row": 9,
+   "amount": 47673,
+   "dirty": true,
+   "dirtyCells": [
+    "J9",
+    "K9"
+   ],
+   "memo": "Xsolla(SpaceArmada)"
+  },
+  {
+   "date": "2026-12-07",
+   "side": "mom",
+   "cat": "점심",
+   "col": "Q",
+   "row": 9,
+   "amount": 27290,
+   "dirty": true,
+   "dirtyCells": [
+    "Q9",
+    "R9"
+   ],
+   "memo": "쿠팡이츠 미니부타동·규동·쇼유라멘"
+  },
+  {
+   "date": "2026-12-07",
+   "side": "mom",
+   "cat": "커피,티",
+   "col": "AE",
+   "row": 9,
+   "amount": 4000,
+   "dirty": true,
+   "dirtyCells": [
+    "AE9",
+    "AF9"
+   ],
+   "memo": "메가MGC커피"
   }
  ],
  "extra": {
