@@ -671,6 +671,34 @@
     "M9"
    ],
    "memo": "제미니 구독"
+  },
+  {
+   "date": "2026-12-07",
+   "side": "mom",
+   "cat": "차량",
+   "col": "AA",
+   "row": 9,
+   "amount": 12200,
+   "dirty": true,
+   "dirtyCells": [
+    "AA9",
+    "AB9"
+   ],
+   "memo": "아이파킹 주차비"
+  },
+  {
+   "date": "2026-12-08",
+   "side": "mom",
+   "cat": "점심",
+   "col": "Q",
+   "row": 10,
+   "amount": 12300,
+   "dirty": true,
+   "dirtyCells": [
+    "Q10",
+    "R10"
+   ],
+   "memo": "쿠팡이츠 볶음밥(북경식)·파김치"
   }
  ],
  "extra": {
