@@ -204,9 +204,7 @@ def cmd_newmonth(target=None):
         if e.get("fixed"):
             keep = dict(e)
             if "관리비" in memo:
-                keep["memo"] = re.sub(r"\d+월관리비", f"{m}월관리비", memo)
-                keep.pop("amount", None); keep.pop("amountNote", None)
-                keep["amount"], keep["pending"] = None, True
+                keep["memo"] = re.sub(r"\d+월관리비(?:\([^)]*\))?", f"{m}월관리비", memo)
         else:
             im = INSTALL.search(memo)
             if im and int(im.group(1)) < int(im.group(2)):
