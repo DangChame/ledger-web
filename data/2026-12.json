@@ -741,6 +741,34 @@
     "K11"
    ],
    "memo": "알리익스프레스"
+  },
+  {
+   "date": "2026-12-09",
+   "side": "mom",
+   "cat": "점심",
+   "col": "Q",
+   "row": 11,
+   "amount": 11900,
+   "dirty": true,
+   "dirtyCells": [
+    "Q11",
+    "R11"
+   ],
+   "memo": "요기요 봉구킹"
+  },
+  {
+   "date": "2026-12-10",
+   "side": "mom",
+   "cat": "간식",
+   "col": "U",
+   "row": 12,
+   "amount": 13450,
+   "dirty": true,
+   "dirtyCells": [
+    "U12",
+    "V12"
+   ],
+   "memo": "코스트코 사워도우번 빵(열린 창고마켓, 네이버쇼핑)"
   }
  ],
  "extra": {
