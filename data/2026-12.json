@@ -699,6 +699,48 @@
     "R10"
    ],
    "memo": "쿠팡이츠 볶음밥(북경식)·파김치"
+  },
+  {
+   "date": "2026-12-07",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 9,
+   "amount": 12500,
+   "dirty": true,
+   "dirtyCells": [
+    "S9",
+    "T9"
+   ],
+   "memo": "스마일꽈배기"
+  },
+  {
+   "date": "2026-12-08",
+   "side": "me",
+   "cat": "여가,식비정산",
+   "col": "J",
+   "row": 10,
+   "amount": 1100,
+   "dirty": true,
+   "dirtyCells": [
+    "J10",
+    "K10"
+   ],
+   "memo": "애플"
+  },
+  {
+   "date": "2026-12-09",
+   "side": "me",
+   "cat": "여가,식비정산",
+   "col": "J",
+   "row": 11,
+   "amount": 27202,
+   "dirty": true,
+   "dirtyCells": [
+    "J11",
+    "K11"
+   ],
+   "memo": "알리익스프레스"
   }
  ],
  "extra": {
