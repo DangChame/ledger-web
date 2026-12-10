@@ -264,9 +264,13 @@
    "cat": "먼슬리페이",
    "col": "L",
    "row": 30,
-   "amount": 18500,
    "memo": "휴대폰 회선(lg헬로비젼, 네이버페이페이백)아이폰13미니",
-   "fixed": true
+   "fixed": true,
+   "amount": 18490,
+   "dirty": true,
+   "dirtyCells": [
+    "L30"
+   ]
   },
   {
    "date": "2026-12-29",
@@ -294,9 +298,13 @@
    "cat": "먼슬리페이",
    "col": "L",
    "row": 33,
-   "amount": 19800,
    "memo": "휴대폰 회선 본폰데이터용",
-   "fixed": true
+   "fixed": true,
+   "amount": 17940,
+   "dirty": true,
+   "dirtyCells": [
+    "L33"
+   ]
   },
   {
    "date": null,
@@ -304,10 +312,14 @@
    "cat": "먼슬리페이",
    "col": "L",
    "row": 34,
-   "amount": 15900,
    "memo": "휴대폰 회선(갤럭시네비",
    "fixed": true,
-   "undated": true
+   "undated": true,
+   "amount": 14310,
+   "dirty": true,
+   "dirtyCells": [
+    "L34"
+   ]
   },
   {
    "date": null,
