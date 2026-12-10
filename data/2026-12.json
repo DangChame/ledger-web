@@ -328,7 +328,7 @@
    "col": "H",
    "row": 37,
    "undated": true,
-   "memo": "N포인트 적립 +3,114",
+   "memo": "N포인트 적립 +3,504",
    "dirty": true,
    "dirtyCells": [
     "I37"
@@ -781,6 +781,48 @@
     "V12"
    ],
    "memo": "코스트코 사워도우번 빵(열린 창고마켓, 네이버쇼핑)"
+  },
+  {
+   "date": "2026-12-10",
+   "side": "mom",
+   "cat": "점심",
+   "col": "Q",
+   "row": 12,
+   "amount": 11400,
+   "dirty": true,
+   "dirtyCells": [
+    "Q12",
+    "R12"
+   ],
+   "memo": "요기요 마라콩나물우삼겹볶음"
+  },
+  {
+   "date": "2026-12-10",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 12,
+   "amount": 12300,
+   "dirty": true,
+   "dirtyCells": [
+    "S12",
+    "T12"
+   ],
+   "memo": "쿠팡이츠 쿼터레그 2조각"
+  },
+  {
+   "date": "2026-12-10",
+   "side": "mom",
+   "cat": "간식",
+   "col": "W",
+   "row": 12,
+   "amount": 25440,
+   "dirty": true,
+   "dirtyCells": [
+    "W12",
+    "X12"
+   ],
+   "memo": "쿠팡 루꼴라 외 3"
   }
  ],
  "extra": {
