@@ -782,6 +782,34 @@
     "X16"
    ],
    "memo": "포대유청단백질(WPI 2kg, 네이버쇼핑)"
+  },
+  {
+   "date": "2026-12-12",
+   "side": "mom",
+   "cat": "교육",
+   "col": "AI",
+   "row": 14,
+   "amount": 7900,
+   "dirty": true,
+   "dirtyCells": [
+    "AI14",
+    "AJ14"
+   ],
+   "memo": "스터디카페(스킵먼데이)"
+  },
+  {
+   "date": "2026-12-14",
+   "side": "mom",
+   "cat": "교육",
+   "col": "AI",
+   "row": 16,
+   "amount": 149000,
+   "dirty": true,
+   "dirtyCells": [
+    "AI16",
+    "AJ16"
+   ],
+   "memo": "스터디카페(스킵먼데이)"
   }
  ],
  "extra": {
