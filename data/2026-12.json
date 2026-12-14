@@ -312,7 +312,11 @@
    "col": "H",
    "row": 37,
    "undated": true,
-   "memo": "N포인트 적립 +3,504"
+   "memo": "N포인트 적립 +17,176",
+   "dirty": true,
+   "dirtyCells": [
+    "I37"
+   ]
   },
   {
    "date": null,
@@ -638,6 +642,146 @@
    "row": 12,
    "amount": 7700,
    "memo": "애플(현질)"
+  },
+  {
+   "date": "2026-12-11",
+   "side": "me",
+   "cat": "여가,식비정산",
+   "col": "J",
+   "row": 13,
+   "amount": 7700,
+   "dirty": true,
+   "dirtyCells": [
+    "J13",
+    "K13"
+   ],
+   "memo": "애플(현질)"
+  },
+  {
+   "date": "2026-12-11",
+   "side": "mom",
+   "cat": "간식",
+   "col": "U",
+   "row": 13,
+   "amount": 14100,
+   "dirty": true,
+   "dirtyCells": [
+    "U13",
+    "V13"
+   ],
+   "memo": "쿠팡이츠 설향딸기"
+  },
+  {
+   "date": "2026-12-12",
+   "side": "mom",
+   "cat": "점심",
+   "col": "Q",
+   "row": 14,
+   "amount": 12200,
+   "dirty": true,
+   "dirtyCells": [
+    "Q14",
+    "R14"
+   ],
+   "memo": "요기요 금도령 빨간찜닭 정식"
+  },
+  {
+   "date": "2026-12-12",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 14,
+   "amount": 15780,
+   "dirty": true,
+   "dirtyCells": [
+    "S14",
+    "T14"
+   ],
+   "memo": "쿠팡 호박고구마 외 1"
+  },
+  {
+   "date": "2026-12-13",
+   "side": "me",
+   "cat": "여가,식비정산",
+   "col": "J",
+   "row": 15,
+   "amount": 17000,
+   "dirty": true,
+   "dirtyCells": [
+    "J15",
+    "K15"
+   ],
+   "memo": "애플(현질)"
+  },
+  {
+   "date": "2026-12-13",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 15,
+   "amount": 12700,
+   "dirty": true,
+   "dirtyCells": [
+    "S15",
+    "T15"
+   ],
+   "memo": "요기요 셀프 마라샹궈"
+  },
+  {
+   "date": "2026-12-14",
+   "side": "mom",
+   "cat": "점심",
+   "col": "Q",
+   "row": 16,
+   "amount": 14000,
+   "dirty": true,
+   "dirtyCells": [
+    "Q16",
+    "R16"
+   ],
+   "memo": "쿠팡이츠 비빔냉면+숯불고기"
+  },
+  {
+   "date": "2026-12-14",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 16,
+   "amount": 4600,
+   "dirty": true,
+   "dirtyCells": [
+    "S16",
+    "T16"
+   ],
+   "memo": "쿠팡 샘표 비빔장"
+  },
+  {
+   "date": "2026-12-14",
+   "side": "mom",
+   "cat": "간식",
+   "col": "U",
+   "row": 16,
+   "amount": 3900,
+   "dirty": true,
+   "dirtyCells": [
+    "U16",
+    "V16"
+   ],
+   "memo": "중앙식자재마트"
+  },
+  {
+   "date": "2026-12-14",
+   "side": "mom",
+   "cat": "간식",
+   "col": "W",
+   "row": 16,
+   "amount": 90900,
+   "dirty": true,
+   "dirtyCells": [
+    "W16",
+    "X16"
+   ],
+   "memo": "포대유청단백질(WPI 2kg, 네이버쇼핑)"
   }
  ],
  "extra": {
