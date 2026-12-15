@@ -312,7 +312,7 @@
    "col": "H",
    "row": 37,
    "undated": true,
-   "memo": "N포인트 적립 +17,278",
+   "memo": "N포인트 적립 +32,930",
    "dirty": true,
    "dirtyCells": [
     "I37"
@@ -325,7 +325,11 @@
    "col": "H",
    "row": 38,
    "undated": true,
-   "memo": "N포인트 사용 -27,961"
+   "memo": "N포인트 사용 -50,539",
+   "dirty": true,
+   "dirtyCells": [
+    "I38"
+   ]
   },
   {
    "date": "2026-12-01",
@@ -810,6 +814,34 @@
     "AJ16"
    ],
    "memo": "스터디카페(스킵먼데이)"
+  },
+  {
+   "date": "2026-12-15",
+   "side": "mom",
+   "cat": "점심",
+   "col": "Q",
+   "row": 17,
+   "amount": 8900,
+   "dirty": true,
+   "dirtyCells": [
+    "Q17",
+    "R17"
+   ],
+   "memo": "쿠팡이츠 제육덮밥"
+  },
+  {
+   "date": "2026-12-15",
+   "side": "mom",
+   "cat": "간식",
+   "col": "U",
+   "row": 17,
+   "amount": 3500,
+   "dirty": true,
+   "dirtyCells": [
+    "U17",
+    "V17"
+   ],
+   "memo": "미인브레드"
   }
  ],
  "extra": {
