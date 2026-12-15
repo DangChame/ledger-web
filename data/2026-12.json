@@ -842,6 +842,21 @@
     "V17"
    ],
    "memo": "미인브레드"
+  },
+  {
+   "date": "2026-12-14",
+   "side": "me",
+   "cat": "먼슬리페이",
+   "col": "L",
+   "row": 16,
+   "amount": 7825,
+   "dirty": true,
+   "dirtyCells": [
+    "L16",
+    "M16"
+   ],
+   "memo": "ChatGPT 구독료(12.15)",
+   "realDate": "2026-12-15"
   }
  ],
  "extra": {
