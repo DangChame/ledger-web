@@ -1,8 +1,9 @@
 (() => {
   const $ = (s) => document.querySelector(s);
   const won = (n) => (n < 0 ? "-" : "") + Math.abs(n).toLocaleString("ko-KR") + "원";
+  const pointText = n => (n > 0 ? "+" : "") + n.toLocaleString("ko-KR") + "P";
   const WD = ["일", "월", "화", "수", "목", "금", "토"];
-  const SIDE = { me: "내 돈", mom: "엄마카드" };
+  const SIDE = { me: "내 돈", mom: "엄마카드", pt: "네이버페이 포인트" };
   const cache = {};
   const st = { months: [], i: 0, side: "all", cat: null, q: "" };
 
@@ -37,7 +38,9 @@
     catch (err) { $("#days").innerHTML = `<p class="empty">불러오지 못했어요 (${esc(err.message)})</p>`; return; }
 
     const isPt = (e) => e.undated && /N포인트/.test(e.memo || "");  // I37/I38 포인트 누적 메모
-    const pts = data.entries.filter(isPt).map((e) => e.memo);
+    const pts = (data.points || []).map(e => ({...e, side:"pt"}));
+    const pointMode = st.side === "pt";
+
     const all = data.entries.filter((e) => !isPt(e));
     all.forEach((e) => { if (e.cat === "점심" || e.cat === "저녁") e.cat = "식사"; });  // 화면에서만 합쳐 보이기 (원본 칸은 그대로)
     const num = (e) => (typeof e.amount === "number" ? e.amount : 0);
@@ -46,6 +49,10 @@
     const tMe = sum(me), tMom = sum(mom), tAll = tMe + tMom;
     const tFixed = sum(all.filter((e) => e.fixed));
 
+    const pointCats = ["적립", "사용"].map(cat => ({
+      cat, key: cat, side: "pt", t: sum(pts.filter(e => e.cat.startsWith(cat)))
+    }));
+    const value = c => c.side === "pt" ? (pts.length ? pointText(c.t) : "미확인") : won(c.t);
     // 요약
     const pMe = tAll > 0 ? Math.max(0, (tMe / tAll) * 100) : 0;
     $("#summary").innerHTML = `
@@ -55,11 +62,19 @@
       <div class="stat mom"><div class="k">엄마카드</div><div class="v">${won(tMom)}</div></div>
       <div class="stat"><div class="k">고정지출</div><div class="v">${won(tFixed)}</div><div class="s">회색 칸 합계</div></div>
       <div class="stat"><div class="k">변동지출</div><div class="v">${won(tAll - tFixed)}</div></div>` +
-      (pts.length ? `<div class="stat big"><div class="k">네이버페이 포인트 (이번 달 누적)</div>${pts.map((t) =>
-        `<div class="s">${esc(t.replace("N포인트 ", ""))}</div>`).join("")}</div>` : "");
+      pointCats.map(c => `<button class="stat pt" data-point="${c.cat}" aria-pressed="${pointMode && st.cat === c.cat}">
+        <div class="k">네이버페이 포인트<br>${c.cat} (${c.cat === "사용" ? "−" : "+"})</div>
+        <div class="v">${value(c)}</div></button>`).join("");
 
-    // 쪽 선택
-    const sideList = st.side === "all" ? all : all.filter((e) => e.side === st.side);
+    function selectPoint(cat) {
+      st.cat = pointMode && st.cat === cat ? null : cat;
+      st.side = "pt";
+      store.set("side", st.side);
+      document.querySelectorAll("#sideTabs button").forEach(b => b.classList.toggle("on", b.dataset.side === st.side));
+      render();
+    }
+    document.querySelectorAll("[data-point]").forEach(b => b.onclick = () => selectPoint(b.dataset.point));
+    const sideList = st.side === "all" ? all : all.filter(e => e.side === st.side);
 
     // 분류별
     const byCat = new Map();
@@ -71,12 +86,14 @@
     }
     const cats = [...byCat.values()].filter((c) => c.t !== 0).sort((a, b) => b.t - a.t);
     const max = Math.max(1, ...cats.map((c) => c.t));
+    if (pointMode || st.side === "all") cats.push(...pointCats);
     $("#cats").innerHTML = cats.length ? cats.map((c) => `
       <div class="cat ${st.cat === c.key ? "sel" : st.cat ? "dim" : ""}" data-key="${esc(c.key)}">
-        <span class="n"><b class="sd ${c.side}"></b>${esc(c.cat)}</span>
-        <span class="t"><i style="width:${Math.max(0, (c.t / max) * 100)}%;background:var(--${c.side})"></i></span>
-        <span class="a">${won(c.t)}</span></div>`).join("") : `<p class="empty">내역 없음</p>`;
+        <span class="n"><b class="sd ${c.side}"></b>${c.side === "pt" ? "네이버페이 포인트 " : ""}${esc(c.cat)}</span>
+        <span class="t"><i style="width:${c.side === "pt" ? 0 : Math.max(0, (c.t / max) * 100)}%;background:var(--${c.side})"></i></span>
+        <span class="a">${value(c)}</span></div>`).join("") : `<p class="empty">내역 없음</p>`;
     $("#cats").querySelectorAll(".cat").forEach((el) => el.onclick = () => {
+      if (el.querySelector(".pt")) return selectPoint(el.dataset.key);
       st.cat = st.cat === el.dataset.key ? null : el.dataset.key; render();
     });
 
@@ -87,8 +104,8 @@
 
     // 날짜별
     const q = st.q.trim().toLowerCase();
-    const shown = sideList.filter((e) => {
-      if (st.cat && ((st.side === "all" ? SIDE[e.side] + " · " : "") + e.cat) !== st.cat) return false;
+    const shown = (pointMode ? pts : sideList).filter((e) => {
+      if (st.cat && (pointMode ? !e.cat.startsWith(st.cat) : ((st.side === "all" ? SIDE[e.side] + " · " : "") + e.cat) !== st.cat)) return false;
       if (q && !((e.memo || "") + " " + e.cat + " " + (e.amountNote || "")).toLowerCase().includes(q)) return false;
       return !e.pending || q || st.cat;
     });
@@ -111,20 +128,20 @@
         const dt = new Date(d + "T00:00:00");
         head = `${dt.getMonth() + 1}월 ${dt.getDate()}일<span class="w">${WD[dt.getDay()]}</span>`;
       }
-      return `<div class="day"><h3><span>${head}</span><span class="sum">${won(sum(es))}</span></h3>
+      return `<div class="day"><h3><span>${head}</span><span class="sum">${pointMode ? pointText(sum(es)) : won(sum(es))}</span></h3>
         <ul class="list">${es.map(row).join("")}</ul></div>`;
     };
     const futSum = future.reduce((a, d) => a + sum(groups.get(d)), 0);
     $("#days").innerHTML = all_k.length || groups.has("zz")
       ? past.map(block).join("") +
         (future.length ? `<div class="sect">이번 달 예정 · ${won(futSum)}</div>` + future.map(block).join("") : "")
-      : `<p class="empty">${q || st.cat ? "맞는 내역이 없어요" : "내역 없음"}</p>`;
+      : `<p class="empty">${pointMode && !pts.length ? "포인트 내역 미확인" : q || st.cat ? "맞는 내역이 없어요" : "내역 없음"}</p>`;
 
     $("#foot").textContent = st.updated ? `마지막 갱신 ${st.updated.replace("T", " ")}` : "";
   }
 
   function row(e) {
-    const amt = typeof e.amount === "number" ? won(e.amount) : e.pending ? "?" : "";
+    const amt = e.side === "pt" ? pointText(e.amount) : typeof e.amount === "number" ? won(e.amount) : e.pending ? "?" : "";
     const chips = [
       e.fixed ? `<span class="chip fixed">고정</span>` : "",
       e.pending ? `<span class="chip warn">금액 미정</span>` : "",      e.amountNote ? `<span class="chip">${esc(e.amountNote)}</span>` : "",
