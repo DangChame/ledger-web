@@ -857,6 +857,49 @@
    ],
    "memo": "ChatGPT 구독료(12.15)",
    "realDate": "2026-12-15"
+  },
+  {
+   "date": "2026-12-16",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 18,
+   "amount": 13000,
+   "dirty": true,
+   "dirtyCells": [
+    "S18",
+    "T18"
+   ],
+   "memo": "쿠팡이츠 전주 비빔라이스 버거 세트 외"
+  },
+  {
+   "date": "2026-12-16",
+   "side": "mom",
+   "cat": "생필품",
+   "col": "Y",
+   "row": 18,
+   "amount": 5060,
+   "dirty": true,
+   "dirtyCells": [
+    "Y18",
+    "Z18"
+   ],
+   "memo": "쿠팡 폴리그린 전자 체온계 2개"
+  },
+  {
+   "date": "2026-12-15",
+   "side": "mom",
+   "cat": "생필품",
+   "col": "Y",
+   "row": 17,
+   "amount": 69900,
+   "dirty": true,
+   "dirtyCells": [
+    "Y17",
+    "Z17"
+   ],
+   "memo": "쿠팡 오쿠 올스텐 가열식 가습기(12.16)",
+   "realDate": "2026-12-16"
   }
  ],
  "extra": {
