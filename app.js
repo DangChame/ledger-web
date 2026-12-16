@@ -25,6 +25,21 @@
 
   const dayOf = (e) => e.realDate || e.date;
 
+  // Display-only detail labels. Source JSON and ledger totals stay unchanged.
+  const displayMemo = (e) => {
+    if (e.side === "pt" && e.date === "2026-12-15" && e.cat === "사용" && e.amount === -22578)
+      return "ChatGPT 구독료";
+    return e.memo || e.cat;
+  };
+
+  const aggregateInstantPoints = (entries) => {
+    const instant = entries.filter((e) => e.memo === "네이버페이 즉시적립" && typeof e.amount === "number" && e.amount > 0);
+    if (instant.length < 2) return entries;
+    const rest = entries.filter((e) => !instant.includes(e));
+    const total = instant.reduce((a, e) => a + e.amount, 0);
+    return [...rest, { ...instant[0], amount: total, monthlyInstant: true, aggregateCount: instant.length }];
+  };
+
   async function render() {
     const m = st.months[st.i];
     const [y, mo] = m.split("-");
@@ -109,22 +124,26 @@
       if (q && !((e.memo || "") + " " + e.cat + " " + (e.amountNote || "")).toLowerCase().includes(q)) return false;
       return !e.pending || q || st.cat;
     });
+    // Apply aggregation after filters so search/category results only count
+    // matching source rows. Other point types remain individual rows.
+    const displayShown = pointMode ? aggregateInstantPoints(shown) : shown;
     const groups = new Map();
-    for (const e of shown) {
-      const d = dayOf(e) || "zz";
+    for (const e of displayShown) {
+      const d = e.monthlyInstant ? "__monthlyInstant" : (dayOf(e) || "zz");
       if (!groups.has(d)) groups.set(d, []);
       groups.get(d).push(e);
     }
     const now = new Date();
     const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
     const all_k = [...groups.keys()].filter((k) => k !== "zz");
-    const past = all_k.filter((k) => k <= today).sort().reverse();
-    const future = all_k.filter((k) => k > today).sort();
+    const past = all_k.filter((k) => k === "__monthlyInstant" || k <= today).sort().reverse();
+    const future = all_k.filter((k) => k !== "__monthlyInstant" && k > today).sort();
     if (groups.has("zz")) future.push("zz");
     const block = (d) => {
       const es = groups.get(d).sort((a, b) => num(b) - num(a));
       let head = "날짜 없음";
-      if (d !== "zz") {
+      if (d === "__monthlyInstant") head = `${+mo}월 합산`;
+      else if (d !== "zz") {
         const dt = new Date(d + "T00:00:00");
         head = `${dt.getMonth() + 1}월 ${dt.getDate()}일<span class="w">${WD[dt.getDay()]}</span>`;
       }
@@ -147,8 +166,9 @@
       e.pending ? `<span class="chip warn">금액 미정</span>` : "",      e.amountNote ? `<span class="chip">${esc(e.amountNote)}</span>` : "",
     ].join("");
     const moved = e.realDate && e.date && e.realDate !== e.date ? " · 칸 위치 " + e.date.slice(5).replace("-", ".") : "";
+    const aggregateChip = e.aggregateCount ? `<span class="chip">${e.aggregateCount}건 합산</span>` : "";
     return `<li class="row"><span class="dot ${e.side}"></span>
-      <div><div class="m">${esc(e.memo || e.cat)}${chips}</div>
+      <div><div class="m">${esc(displayMemo(e))}${aggregateChip}${chips}</div>
       <div class="c">${SIDE[e.side]} · ${esc(e.cat)}${moved}</div></div>
       <div class="amt ${typeof e.amount === "number" && e.amount < 0 ? "neg" : ""}">${amt}</div></li>`;
   }
