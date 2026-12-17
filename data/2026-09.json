@@ -1679,73 +1679,85 @@
    "date": "2026-09-23",
    "cat": "적립",
    "amount": 10000,
-   "memo": "GS&쿠폰적립"
+   "memo": "GS&쿠폰적립",
+   "sourceType": "nonpurchase"
   },
   {
    "date": "2026-09-23",
    "cat": "적립",
    "amount": 30000,
-   "memo": "기프티쇼 쿠폰적립"
+   "memo": "기프티쇼 쿠폰적립",
+   "sourceType": "nonpurchase"
   },
   {
    "date": "2026-09-23",
    "cat": "적립",
    "amount": 1000,
-   "memo": "예스24티켓 8월 프로모션"
+   "memo": "예스24티켓 8월 프로모션",
+   "sourceType": "nonpurchase"
   },
   {
    "date": "2026-09-18",
    "cat": "적립",
    "amount": 146,
-   "memo": "링케 핸드폰 스트랩 플로우 홀더 링크 세트 핸드 P타입 분실 도난 방지 줄"
+   "memo": "링케 핸드폰 스트랩 플로우 홀더 링크 세트 핸드 P타입 분실 도난 방지 줄",
+   "sourceType": "purchase"
   },
   {
    "date": "2026-09-18",
    "cat": "적립",
    "amount": 146,
-   "memo": "링케 핸드폰 스트랩 플로우 홀더 링크 세트 핸드 P타입 분실 도난 방지 줄"
+   "memo": "링케 핸드폰 스트랩 플로우 홀더 링크 세트 핸드 P타입 분실 도난 방지 줄",
+   "sourceType": "purchase"
   },
   {
    "date": "2026-09-18",
    "cat": "적립",
    "amount": 30000,
-   "memo": "GS&쿠폰적립"
+   "memo": "GS&쿠폰적립",
+   "sourceType": "nonpurchase"
   },
   {
    "date": "2026-09-18",
    "cat": "적립",
    "amount": 10000,
-   "memo": "GS&쿠폰적립"
+   "memo": "GS&쿠폰적립",
+   "sourceType": "nonpurchase"
   },
   {
    "date": "2026-09-15",
    "cat": "적립",
    "amount": 2061,
-   "memo": "네이버페이 라인프렌즈 신한카드 제휴카드 포인트 적립"
+   "memo": "네이버페이 라인프렌즈 신한카드 제휴카드 포인트 적립",
+   "sourceType": "nonpurchase"
   },
   {
    "date": "2026-09-13",
    "cat": "적립",
    "amount": 1112,
-   "memo": "강데이즈 헤어 · 컷, 남자펌"
+   "memo": "강데이즈 헤어 · 컷, 남자펌",
+   "sourceType": "purchase"
   },
   {
    "date": "2026-09-12",
    "cat": "사용",
    "amount": -1093,
-   "memo": "링케 핸드폰 스트랩 플로우 홀더 링크 세트 핸드 P타입 분실 도난 방지 줄 외 1개 상"
+   "memo": "링케 핸드폰 스트랩 플로우 홀더 링크 세트 핸드 P타입 분실 도난 방지 줄 외 1개 상",
+   "sourceType": "nonpurchase"
   },
   {
    "date": "2026-09-08",
    "cat": "적립",
    "amount": 1093,
-   "memo": "아이러브베베 시그니앙 오블루 75g엠보 아기물티슈 77매 10팩 캡형"
+   "memo": "아이러브베베 시그니앙 오블루 75g엠보 아기물티슈 77매 10팩 캡형",
+   "sourceType": "purchase"
   },
   {
    "date": "2026-09-03",
    "cat": "사용",
    "amount": -2150,
-   "memo": "장혜리 첼로 독주회 외 1개 상품"
+   "memo": "장혜리 첼로 독주회 외 1개 상품",
+   "sourceType": "nonpurchase"
   }
  ]
 }
