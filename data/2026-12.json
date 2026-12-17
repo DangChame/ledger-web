@@ -312,7 +312,7 @@
    "col": "H",
    "row": 37,
    "undated": true,
-   "memo": "N포인트 적립 +35,930",
+   "memo": "N포인트 적립 +35,947",
    "dirty": true,
    "dirtyCells": [
     "I37"
@@ -900,6 +900,34 @@
    ],
    "memo": "쿠팡 오쿠 올스텐 가열식 가습기(12.16)",
    "realDate": "2026-12-16"
+  },
+  {
+   "date": "2026-12-17",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 19,
+   "amount": 10900,
+   "dirty": true,
+   "dirtyCells": [
+    "S19",
+    "T19"
+   ],
+   "memo": "쿠팡이츠 즈란소고기덮밥+미니마파두부"
+  },
+  {
+   "date": "2026-12-17",
+   "side": "mom",
+   "cat": "생필품",
+   "col": "Y",
+   "row": 19,
+   "amount": 10670,
+   "dirty": true,
+   "dirtyCells": [
+    "Y19",
+    "Z19"
+   ],
+   "memo": "쿠팡 메모리폼 허리베개"
   }
  ],
  "extra": {
@@ -911,6 +939,20 @@
   "mom": 127967
  },
  "points": [
+  {
+   "date": "2026-12-17",
+   "cat": "적립",
+   "amount": 15,
+   "memo": "네이버페이 즉시적립",
+   "sourceType": "nonpurchase"
+  },
+  {
+   "date": "2026-12-17",
+   "cat": "적립",
+   "amount": 2,
+   "memo": "클릭 미션_클릭 적립",
+   "sourceType": "nonpurchase"
+  },
   {
    "date": "2026-12-16",
    "cat": "적립",
