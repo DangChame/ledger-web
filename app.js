@@ -32,12 +32,16 @@
     return e.memo || e.cat;
   };
 
-  const aggregateInstantPoints = (entries) => {
-    const instant = entries.filter((e) => e.memo === "네이버페이 즉시적립" && typeof e.amount === "number" && e.amount > 0);
-    if (instant.length < 2) return entries;
-    const rest = entries.filter((e) => !instant.includes(e));
-    const total = instant.reduce((a, e) => a + e.amount, 0);
-    return [...rest, { ...instant[0], amount: total, monthlyInstant: true, aggregateCount: instant.length }];
+  const aggregateSmallNonPurchasePoints = (entries) => {
+    // sourceType is written from Naver's buyAcmTradeYn. Keep legacy rows
+    // conservative: only explicitly recognizable non-purchase rewards are
+    // eligible; unknown/product-like titles remain individual rows.
+    const small = entries.filter((e) => e.cat === "적립" && typeof e.amount === "number" && e.amount > 0 && e.amount <= 100 &&
+      (e.sourceType === "nonpurchase" || (!e.sourceType && /스토어|클릭|즉시적립|조회|추천|뽑기|QR오더/.test(e.memo || ""))));
+    if (!small.length) return entries;
+    const rest = entries.filter((e) => !small.includes(e));
+    const total = small.reduce((a, e) => a + e.amount, 0);
+    return [...rest, { ...small[0], amount: total, monthlySmallNonPurchase: true, aggregateCount: small.length }];
   };
 
   async function render() {
@@ -126,23 +130,23 @@
     });
     // Apply aggregation after filters so search/category results only count
     // matching source rows. Other point types remain individual rows.
-    const displayShown = pointMode ? aggregateInstantPoints(shown) : shown;
+    const displayShown = pointMode ? aggregateSmallNonPurchasePoints(shown) : shown;
     const groups = new Map();
     for (const e of displayShown) {
-      const d = e.monthlyInstant ? "__monthlyInstant" : (dayOf(e) || "zz");
+      const d = e.monthlySmallNonPurchase ? "__monthlySmallNonPurchase" : (dayOf(e) || "zz");
       if (!groups.has(d)) groups.set(d, []);
       groups.get(d).push(e);
     }
     const now = new Date();
     const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
     const all_k = [...groups.keys()].filter((k) => k !== "zz");
-    const past = all_k.filter((k) => k === "__monthlyInstant" || k <= today).sort().reverse();
-    const future = all_k.filter((k) => k !== "__monthlyInstant" && k > today).sort();
+    const past = all_k.filter((k) => k === "__monthlySmallNonPurchase" || k <= today).sort().reverse();
+    const future = all_k.filter((k) => k !== "__monthlySmallNonPurchase" && k > today).sort();
     if (groups.has("zz")) future.push("zz");
     const block = (d) => {
       const es = groups.get(d).sort((a, b) => num(b) - num(a));
       let head = "날짜 없음";
-      if (d === "__monthlyInstant") head = `${+mo}월 합산`;
+      if (d === "__monthlySmallNonPurchase") head = `${+mo}월 소액 적립 합산`;
       else if (d !== "zz") {
         const dt = new Date(d + "T00:00:00");
         head = `${dt.getMonth() + 1}월 ${dt.getDate()}일<span class="w">${WD[dt.getDay()]}</span>`;
