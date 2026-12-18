@@ -312,7 +312,7 @@
    "col": "H",
    "row": 37,
    "undated": true,
-   "memo": "N포인트 적립 +35,947",
+   "memo": "N포인트 적립 +75,492",
    "dirty": true,
    "dirtyCells": [
     "I37"
@@ -892,14 +892,14 @@
    "cat": "생필품",
    "col": "Y",
    "row": 17,
-   "amount": 69900,
    "dirty": true,
    "dirtyCells": [
     "Y17",
     "Z17"
    ],
    "memo": "쿠팡 오쿠 올스텐 가열식 가습기(12.16)",
-   "realDate": "2026-12-16"
+   "realDate": "2026-12-16",
+   "amount": 59000
   },
   {
    "date": "2026-12-17",
@@ -942,6 +942,20 @@
     "AB19"
    ],
    "memo": "일성 트루엘 주차비"
+  },
+  {
+   "date": "2026-12-18",
+   "side": "mom",
+   "cat": "점심",
+   "col": "Q",
+   "row": 20,
+   "amount": 13758,
+   "dirty": true,
+   "dirtyCells": [
+    "Q20",
+    "R20"
+   ],
+   "memo": "쿠팡이츠 딸기 요거트 머랭 롤·호밀100%"
   }
  ],
  "extra": {
@@ -953,6 +967,27 @@
   "mom": 127967
  },
  "points": [
+  {
+   "date": "2026-12-18",
+   "cat": "적립",
+   "amount": 4545,
+   "memo": "독일산 분리유청단백질 웨이프로틴 아이솔레이트 보충제 저먼프로트9000 WPI 2kg",
+   "sourceType": "purchase"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "적립",
+   "amount": 30000,
+   "memo": "GS&쿠폰적립",
+   "sourceType": "nonpurchase"
+  },
+  {
+   "date": "2026-12-18",
+   "cat": "적립",
+   "amount": 5000,
+   "memo": "다우기술 쿠폰적립",
+   "sourceType": "nonpurchase"
+  },
   {
    "date": "2026-12-17",
    "cat": "적립",
