@@ -928,6 +928,20 @@
     "Z19"
    ],
    "memo": "쿠팡 메모리폼 허리베개"
+  },
+  {
+   "date": "2026-12-17",
+   "side": "mom",
+   "cat": "차량",
+   "col": "AA",
+   "row": 19,
+   "amount": 66000,
+   "dirty": true,
+   "dirtyCells": [
+    "AA19",
+    "AB19"
+   ],
+   "memo": "일성 트루엘 주차비"
   }
  ],
  "extra": {
