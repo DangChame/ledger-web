@@ -325,7 +325,7 @@
    "col": "H",
    "row": 38,
    "undated": true,
-   "memo": "N포인트 사용 -50,539",
+   "memo": "N포인트 사용 -100,339",
    "dirty": true,
    "dirtyCells": [
     "I38"
@@ -956,6 +956,119 @@
     "R20"
    ],
    "memo": "쿠팡이츠 딸기 요거트 머랭 롤·호밀100%"
+  },
+  {
+   "date": "2026-12-18",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 20,
+   "amount": 11700,
+   "dirty": true,
+   "dirtyCells": [
+    "S20",
+    "T20"
+   ],
+   "memo": "배민 배달주문"
+  },
+  {
+   "date": "2026-12-19",
+   "side": "mom",
+   "cat": "점심",
+   "col": "Q",
+   "row": 21,
+   "amount": 11000,
+   "dirty": true,
+   "dirtyCells": [
+    "Q21",
+    "R21"
+   ],
+   "memo": "쿠팡이츠 찹쌀 꿔바로우중"
+  },
+  {
+   "date": "2026-12-19",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 21,
+   "amount": 27000,
+   "dirty": true,
+   "dirtyCells": [
+    "S21",
+    "T21"
+   ],
+   "memo": "멘탄"
+  },
+  {
+   "date": "2026-12-19",
+   "side": "mom",
+   "cat": "차량",
+   "col": "AA",
+   "row": 21,
+   "amount": 6000,
+   "dirty": true,
+   "dirtyCells": [
+    "AA21",
+    "AB21"
+   ],
+   "memo": "주차권"
+  },
+  {
+   "date": "2026-12-18",
+   "side": "mom",
+   "cat": "차량",
+   "col": "AA",
+   "row": 20,
+   "amount": 80000,
+   "dirty": true,
+   "dirtyCells": [
+    "AA20",
+    "AB20"
+   ],
+   "memo": "주유(씨더블유창원사당)(12.19)",
+   "realDate": "2026-12-19"
+  },
+  {
+   "date": "2026-12-19",
+   "side": "mom",
+   "cat": "커피,티",
+   "col": "AE",
+   "row": 21,
+   "amount": 20800,
+   "dirty": true,
+   "dirtyCells": [
+    "AE21",
+    "AF21"
+   ],
+   "memo": "투썸플레이스"
+  },
+  {
+   "date": "2026-12-19",
+   "side": "mom",
+   "cat": "교육",
+   "col": "AI",
+   "row": 21,
+   "amount": 40000,
+   "dirty": true,
+   "dirtyCells": [
+    "AI21",
+    "AJ21"
+   ],
+   "memo": "에듀비"
+  },
+  {
+   "date": "2026-12-19",
+   "side": "mom",
+   "cat": "이외",
+   "col": "AK",
+   "row": 21,
+   "amount": 55600,
+   "dirty": true,
+   "dirtyCells": [
+    "AK21",
+    "AL21"
+   ],
+   "memo": "강데이즈 헤어(현아 실장)"
   }
  ],
  "extra": {
@@ -967,6 +1080,27 @@
   "mom": 127967
  },
  "points": [
+  {
+   "date": "2026-12-20",
+   "cat": "사용",
+   "amount": -14794,
+   "memo": "듄: 파트 3(2D4K) 신림 4관 LASER, 리클라이너 외 1개 상품",
+   "sourceType": "nonpurchase"
+  },
+  {
+   "date": "2026-12-20",
+   "cat": "사용",
+   "amount": -20000,
+   "memo": "듄: 파트 3(2D) 서울대입구 2관 외 1개 상품",
+   "sourceType": "nonpurchase"
+  },
+  {
+   "date": "2026-12-19",
+   "cat": "사용",
+   "amount": -15006,
+   "memo": "Xsolla /SpaceArmada",
+   "sourceType": "nonpurchase"
+  },
   {
    "date": "2026-12-18",
    "cat": "적립",
