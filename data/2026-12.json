@@ -312,7 +312,7 @@
    "col": "H",
    "row": 37,
    "undated": true,
-   "memo": "N포인트 적립 +75,492",
+   "memo": "N포인트 적립 +76,604",
    "dirty": true,
    "dirtyCells": [
     "I37"
@@ -325,7 +325,7 @@
    "col": "H",
    "row": 38,
    "undated": true,
-   "memo": "N포인트 사용 -100,339",
+   "memo": "N포인트 사용 -85,545",
    "dirty": true,
    "dirtyCells": [
     "I38"
@@ -1069,6 +1069,91 @@
     "AL21"
    ],
    "memo": "강데이즈 헤어(현아 실장)"
+  },
+  {
+   "date": "2026-12-19",
+   "side": "mom",
+   "cat": "간식",
+   "col": "U",
+   "row": 21,
+   "amount": 19060,
+   "dirty": true,
+   "dirtyCells": [
+    "U21",
+    "V21"
+   ],
+   "memo": "배민 배달주문"
+  },
+  {
+   "date": "2026-12-20",
+   "side": "mom",
+   "cat": "점심",
+   "col": "Q",
+   "row": 22,
+   "amount": 13000,
+   "dirty": true,
+   "dirtyCells": [
+    "Q22",
+    "R22"
+   ],
+   "memo": "더 랑고스"
+  },
+  {
+   "date": "2026-12-20",
+   "side": "mom",
+   "cat": "생필품",
+   "col": "Y",
+   "row": 22,
+   "amount": 21540,
+   "dirty": true,
+   "dirtyCells": [
+    "Y22",
+    "Z22"
+   ],
+   "memo": "쿠팡 브리타 정수기 필터"
+  },
+  {
+   "date": "2026-12-20",
+   "side": "mom",
+   "cat": "차량",
+   "col": "AA",
+   "row": 22,
+   "amount": 3000,
+   "dirty": true,
+   "dirtyCells": [
+    "AA22",
+    "AB22"
+   ],
+   "memo": "고터주차장"
+  },
+  {
+   "date": "2026-12-16",
+   "side": "mom",
+   "cat": "차량",
+   "col": "AA",
+   "row": 18,
+   "amount": 4000,
+   "dirty": true,
+   "dirtyCells": [
+    "AA18",
+    "AB18"
+   ],
+   "memo": "주차(용산구시설관리공단)(12.20)",
+   "realDate": "2026-12-20"
+  },
+  {
+   "date": "2026-12-20",
+   "side": "mom",
+   "cat": "커피,티",
+   "col": "AE",
+   "row": 22,
+   "amount": 7900,
+   "dirty": true,
+   "dirtyCells": [
+    "AE22",
+    "AF22"
+   ],
+   "memo": "콩카페 이태원점"
   }
  ],
  "extra": {
@@ -1080,6 +1165,20 @@
   "mom": 127967
  },
  "points": [
+  {
+   "date": "2026-12-20",
+   "cat": "적립",
+   "amount": 1112,
+   "memo": "구매적립",
+   "sourceType": "purchase"
+  },
+  {
+   "date": "2026-12-20",
+   "cat": "사용 취소",
+   "amount": 14794,
+   "memo": "듄: 파트 3(2D4K) 신림 4관 LASER, 리클라이너 외 1개 상품",
+   "sourceType": "nonpurchase"
+  },
   {
    "date": "2026-12-20",
    "cat": "사용",
