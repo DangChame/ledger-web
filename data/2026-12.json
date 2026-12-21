@@ -325,7 +325,7 @@
    "col": "H",
    "row": 38,
    "undated": true,
-   "memo": "N포인트 사용 -85,545",
+   "memo": "N포인트 사용 -100,570",
    "dirty": true,
    "dirtyCells": [
     "I38"
@@ -1182,6 +1182,48 @@
     "V22"
    ],
    "memo": "더빈마켓"
+  },
+  {
+   "date": "2026-12-21",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 23,
+   "amount": 17500,
+   "dirty": true,
+   "dirtyCells": [
+    "S23",
+    "T23"
+   ],
+   "memo": "쿠팡이츠 푹소스 더블 팩 루이지애나 치킨샌드위치 세트"
+  },
+  {
+   "date": "2026-12-21",
+   "side": "mom",
+   "cat": "간식",
+   "col": "U",
+   "row": 23,
+   "amount": 27950,
+   "dirty": true,
+   "dirtyCells": [
+    "U23",
+    "V23"
+   ],
+   "memo": "쿠팡 닥터유 단백질칩 외 3"
+  },
+  {
+   "date": "2026-12-21",
+   "side": "mom",
+   "cat": "생필품",
+   "col": "Y",
+   "row": 23,
+   "amount": 20450,
+   "dirty": true,
+   "dirtyCells": [
+    "Y23",
+    "Z23"
+   ],
+   "memo": "쿠팡 브리타 정수기 필터 3p"
   }
  ],
  "extra": {
@@ -1193,6 +1235,13 @@
   "mom": 127967
  },
  "points": [
+  {
+   "date": "2026-12-22",
+   "cat": "사용",
+   "amount": -15025,
+   "memo": "Xsolla /SpaceArmada",
+   "sourceType": "nonpurchase"
+  },
   {
    "date": "2026-12-20",
    "cat": "적립",
