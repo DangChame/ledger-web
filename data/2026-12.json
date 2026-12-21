@@ -1154,6 +1154,34 @@
     "AF22"
    ],
    "memo": "콩카페 이태원점"
+  },
+  {
+   "date": "2026-12-20",
+   "side": "me",
+   "cat": "데이트",
+   "col": "D",
+   "row": 22,
+   "amount": 33900,
+   "dirty": true,
+   "dirtyCells": [
+    "D22",
+    "E22"
+   ],
+   "memo": "더 랑고스"
+  },
+  {
+   "date": "2026-12-20",
+   "side": "mom",
+   "cat": "간식",
+   "col": "U",
+   "row": 22,
+   "amount": 9100,
+   "dirty": true,
+   "dirtyCells": [
+    "U22",
+    "V22"
+   ],
+   "memo": "더빈마켓"
   }
  ],
  "extra": {
