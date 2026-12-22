@@ -180,9 +180,14 @@
    "cat": "먼슬리페이",
    "col": "L",
    "row": 23,
-   "amount": 990,
-   "memo": "톡서랍",
-   "fixed": true
+   "memo": "기존 990원 + 붕어빵·순대 9,100원",
+   "fixed": true,
+   "amount": 10090,
+   "dirty": true,
+   "dirtyCells": [
+    "L23",
+    "M23"
+   ]
   },
   {
    "date": "2026-12-21",
@@ -1224,6 +1229,20 @@
     "Z23"
    ],
    "memo": "쿠팡 브리타 정수기 필터 3p"
+  },
+  {
+   "date": "2026-12-21",
+   "side": "mom",
+   "cat": "여가",
+   "col": "AC",
+   "row": 23,
+   "amount": 18710,
+   "dirty": true,
+   "dirtyCells": [
+    "AC23",
+    "AD23"
+   ],
+   "memo": "크리스마스 선물(미니트리)"
   }
  ],
  "extra": {
