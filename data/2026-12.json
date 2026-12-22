@@ -312,7 +312,7 @@
    "col": "H",
    "row": 37,
    "undated": true,
-   "memo": "N포인트 적립 +76,604",
+   "memo": "N포인트 적립 +81,604",
    "dirty": true,
    "dirtyCells": [
     "I37"
@@ -1101,20 +1101,6 @@
   {
    "date": "2026-12-20",
    "side": "mom",
-   "cat": "생필품",
-   "col": "Y",
-   "row": 22,
-   "amount": 21540,
-   "dirty": true,
-   "dirtyCells": [
-    "Y22",
-    "Z22"
-   ],
-   "memo": "쿠팡 브리타 정수기 필터"
-  },
-  {
-   "date": "2026-12-20",
-   "side": "mom",
    "cat": "차량",
    "col": "AA",
    "row": 22,
@@ -1252,6 +1238,62 @@
     "C23"
    ],
    "memo": "붕어빵·순대"
+  },
+  {
+   "date": "2026-12-21",
+   "side": "mom",
+   "cat": "차량",
+   "col": "AA",
+   "row": 23,
+   "amount": 21600,
+   "dirty": true,
+   "dirtyCells": [
+    "AA23",
+    "AB23"
+   ],
+   "memo": "아이파킹 주차비"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 24,
+   "amount": 20400,
+   "dirty": true,
+   "dirtyCells": [
+    "S24",
+    "T24"
+   ],
+   "memo": "요기요 슈프림 양념치킨"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "mom",
+   "cat": "생필품",
+   "col": "Y",
+   "row": 24,
+   "amount": 15460,
+   "dirty": true,
+   "dirtyCells": [
+    "Y24",
+    "Z24"
+   ],
+   "memo": "쿠팡 세타필 바디워시 1L"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "mom",
+   "cat": "커피,티",
+   "col": "AE",
+   "row": 24,
+   "amount": 3700,
+   "dirty": true,
+   "dirtyCells": [
+    "AE24",
+    "AF24"
+   ],
+   "memo": "메가MGC커피"
   }
  ],
  "extra": {
@@ -1263,6 +1305,13 @@
   "mom": 127967
  },
  "points": [
+  {
+   "date": "2026-12-22",
+   "cat": "적립",
+   "amount": 5000,
+   "memo": "GS&쿠폰적립",
+   "sourceType": "nonpurchase"
+  },
   {
    "date": "2026-12-22",
    "cat": "사용",
@@ -1704,5 +1753,11 @@
    "memo": "네이버페이 즉시적립",
    "sourceType": "nonpurchase"
   }
+ ],
+ "cleared": [
+  [
+   "Y",
+   22
+  ]
  ]
 }
