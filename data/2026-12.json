@@ -180,14 +180,9 @@
    "cat": "먼슬리페이",
    "col": "L",
    "row": 23,
-   "memo": "기존 990원 + 붕어빵·순대 9,100원",
-   "fixed": true,
-   "amount": 10090,
-   "dirty": true,
-   "dirtyCells": [
-    "L23",
-    "M23"
-   ]
+   "amount": 990,
+   "memo": "톡서랍",
+   "fixed": true
   },
   {
    "date": "2026-12-21",
@@ -1243,6 +1238,20 @@
     "AD23"
    ],
    "memo": "크리스마스 선물(미니트리)"
+  },
+  {
+   "date": "2026-12-21",
+   "side": "me",
+   "cat": "식비",
+   "col": "B",
+   "row": 23,
+   "amount": 9100,
+   "dirty": true,
+   "dirtyCells": [
+    "B23",
+    "C23"
+   ],
+   "memo": "붕어빵·순대"
   }
  ],
  "extra": {
