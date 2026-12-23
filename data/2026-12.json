@@ -1394,6 +1394,34 @@
    ],
    "memo": "쿠팡 하이드로콜로이드 습윤밴드(12.23)",
    "realDate": "2026-12-23"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "me",
+   "cat": "데이트",
+   "col": "D",
+   "row": 25,
+   "amount": 36000,
+   "dirty": true,
+   "dirtyCells": [
+    "D25",
+    "E25"
+   ],
+   "memo": "보나비"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "mom",
+   "cat": "여가",
+   "col": "AC",
+   "row": 25,
+   "amount": 28000,
+   "dirty": true,
+   "dirtyCells": [
+    "AC25",
+    "AD25"
+   ],
+   "memo": "놀유니버스(데이트 티켓)"
   }
  ],
  "extra": {
