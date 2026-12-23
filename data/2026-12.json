@@ -325,7 +325,7 @@
    "col": "H",
    "row": 38,
    "undated": true,
-   "memo": "N포인트 사용 -100,570",
+   "memo": "N포인트 사용 -106,451",
    "dirty": true,
    "dirtyCells": [
     "I38"
@@ -1294,6 +1294,106 @@
     "AF24"
    ],
    "memo": "메가MGC커피"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "me",
+   "cat": "먼슬리페이",
+   "col": "L",
+   "row": 25,
+   "amount": 24834,
+   "dirty": true,
+   "dirtyCells": [
+    "L25",
+    "M25"
+   ],
+   "memo": "클로드프로"
+  },
+  {
+   "date": "2026-12-22",
+   "side": "mom",
+   "cat": "차량",
+   "col": "AA",
+   "row": 24,
+   "amount": 24100,
+   "dirty": true,
+   "dirtyCells": [
+    "AA24",
+    "AB24"
+   ],
+   "memo": "아이파킹 주차비"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 25,
+   "amount": 16984,
+   "dirty": true,
+   "dirtyCells": [
+    "S25",
+    "T25"
+   ],
+   "memo": "쿠팡이츠 오리지널치킨 5조각·트위스터세트"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "mom",
+   "cat": "생필품",
+   "col": "Y",
+   "row": 25,
+   "amount": 10880,
+   "dirty": true,
+   "dirtyCells": [
+    "Y25",
+    "Z25"
+   ],
+   "memo": "쿠팡 휴대폰 스트랩 연결 고리 외 1"
+  },
+  {
+   "date": "2026-12-23",
+   "side": "mom",
+   "cat": "차량",
+   "col": "AA",
+   "row": 25,
+   "amount": 23500,
+   "dirty": true,
+   "dirtyCells": [
+    "AA25",
+    "AB25"
+   ],
+   "memo": "아이파킹 주차비"
+  },
+  {
+   "date": "2026-12-20",
+   "side": "mom",
+   "cat": "생필품",
+   "col": "Y",
+   "row": 22,
+   "amount": 27500,
+   "dirty": true,
+   "dirtyCells": [
+    "Y22",
+    "Z22"
+   ],
+   "memo": "메가라운지약국(12.23)",
+   "realDate": "2026-12-23"
+  },
+  {
+   "date": "2026-12-19",
+   "side": "mom",
+   "cat": "생필품",
+   "col": "Y",
+   "row": 21,
+   "amount": 6990,
+   "dirty": true,
+   "dirtyCells": [
+    "Y21",
+    "Z21"
+   ],
+   "memo": "쿠팡 하이드로콜로이드 습윤밴드(12.23)",
+   "realDate": "2026-12-23"
   }
  ],
  "extra": {
@@ -1305,6 +1405,13 @@
   "mom": 127967
  },
  "points": [
+  {
+   "date": "2026-12-23",
+   "cat": "사용",
+   "amount": -5881,
+   "memo": "Claude 구독료",
+   "sourceType": "nonpurchase"
+  },
   {
    "date": "2026-12-22",
    "cat": "적립",
