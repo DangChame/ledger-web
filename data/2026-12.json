@@ -312,7 +312,7 @@
    "col": "H",
    "row": 37,
    "undated": true,
-   "memo": "N포인트 적립 +81,604",
+   "memo": "N포인트 적립 +124,604",
    "dirty": true,
    "dirtyCells": [
     "I37"
@@ -1433,6 +1433,27 @@
   "mom": 127967
  },
  "points": [
+  {
+   "date": "2026-12-24",
+   "cat": "적립",
+   "amount": 30000,
+   "memo": "기프티쇼 쿠폰적립",
+   "sourceType": "nonpurchase"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "적립",
+   "amount": 10000,
+   "memo": "GS&쿠폰적립",
+   "sourceType": "nonpurchase"
+  },
+  {
+   "date": "2026-12-24",
+   "cat": "적립",
+   "amount": 3000,
+   "memo": "기프티쇼 쿠폰적립",
+   "sourceType": "nonpurchase"
+  },
   {
    "date": "2026-12-23",
    "cat": "사용",
