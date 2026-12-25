@@ -1422,6 +1422,105 @@
     "AD25"
    ],
    "memo": "놀유니버스(데이트 티켓)"
+  },
+  {
+   "date": "2026-12-24",
+   "side": "me",
+   "cat": "데이트",
+   "col": "D",
+   "row": 26,
+   "amount": 7500,
+   "dirty": true,
+   "dirtyCells": [
+    "D26",
+    "E26"
+   ],
+   "memo": "아이갓에브리씽 강동"
+  },
+  {
+   "date": "2026-12-24",
+   "side": "mom",
+   "cat": "점심",
+   "col": "Q",
+   "row": 26,
+   "amount": 23700,
+   "dirty": true,
+   "dirtyCells": [
+    "Q26",
+    "R26"
+   ],
+   "memo": "쿠팡이츠 아르도르·모르타델라 피스타치오"
+  },
+  {
+   "date": "2026-12-24",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 26,
+   "amount": 17290,
+   "dirty": true,
+   "dirtyCells": [
+    "S26",
+    "T26"
+   ],
+   "memo": "쿠팡 깐마늘·부라타치즈·생크림"
+  },
+  {
+   "date": "2026-12-24",
+   "side": "mom",
+   "cat": "간식",
+   "col": "U",
+   "row": 26,
+   "amount": 6740,
+   "dirty": true,
+   "dirtyCells": [
+    "U26",
+    "V26"
+   ],
+   "memo": "중앙식자재마트"
+  },
+  {
+   "date": "2026-12-24",
+   "side": "mom",
+   "cat": "차량",
+   "col": "AA",
+   "row": 26,
+   "amount": 3000,
+   "dirty": true,
+   "dirtyCells": [
+    "AA26",
+    "AB26"
+   ],
+   "memo": "강동아트센터 주차비(강동문화재단)"
+  },
+  {
+   "date": "2026-12-15",
+   "side": "mom",
+   "cat": "차량",
+   "col": "AA",
+   "row": 17,
+   "amount": 3600,
+   "dirty": true,
+   "dirtyCells": [
+    "AA17",
+    "AB17"
+   ],
+   "memo": "롯데월드몰 주차비(12.24)",
+   "realDate": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "side": "mom",
+   "cat": "커피,티",
+   "col": "AE",
+   "row": 26,
+   "amount": 66130,
+   "dirty": true,
+   "dirtyCells": [
+    "AE26",
+    "AF26"
+   ],
+   "memo": "일리 에티오피아 캡슐커피 100개입(쿠팡)"
   }
  ],
  "extra": {
