@@ -1551,6 +1551,34 @@
    ],
    "memo": "B마트 살치살 스테이크용 200g×2(12.24)",
    "realDate": "2026-12-24"
+  },
+  {
+   "date": "2026-12-25",
+   "side": "mom",
+   "cat": "점심",
+   "col": "Q",
+   "row": 27,
+   "amount": 15000,
+   "dirty": true,
+   "dirtyCells": [
+    "Q27",
+    "R27"
+   ],
+   "memo": "쿠팡이츠 떡볶이 탕수육"
+  },
+  {
+   "date": "2026-12-25",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 27,
+   "amount": 5130,
+   "dirty": true,
+   "dirtyCells": [
+    "S27",
+    "T27"
+   ],
+   "memo": "쿠팡 통흑후추밀"
   }
  ],
  "extra": {
