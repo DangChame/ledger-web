@@ -1302,11 +1302,7 @@
    "col": "H",
    "row": 37,
    "undated": true,
-   "memo": "N포인트 적립 +8,500",
-   "dirty": true,
-   "dirtyCells": [
-    "I37"
-   ]
+   "memo": "N포인트 적립 +8,500"
   },
   {
    "date": null,
@@ -1315,11 +1311,7 @@
    "col": "H",
    "row": 38,
    "undated": true,
-   "memo": "N포인트 사용 -9,146",
-   "dirty": true,
-   "dirtyCells": [
-    "I38"
-   ]
+   "memo": "N포인트 사용 -9,146"
   }
  ],
  "sheetTotals": {

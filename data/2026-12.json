@@ -312,11 +312,7 @@
    "col": "H",
    "row": 37,
    "undated": true,
-   "memo": "N포인트 적립 +124,604",
-   "dirty": true,
-   "dirtyCells": [
-    "I37"
-   ]
+   "memo": "N포인트 적립 +124,604"
   },
   {
    "date": null,
@@ -325,11 +321,7 @@
    "col": "H",
    "row": 38,
    "undated": true,
-   "memo": "N포인트 사용 -116,334",
-   "dirty": true,
-   "dirtyCells": [
-    "I38"
-   ]
+   "memo": "N포인트 사용 -116,334"
   },
   {
    "date": "2026-12-01",
@@ -654,11 +646,6 @@
    "col": "J",
    "row": 13,
    "amount": 7700,
-   "dirty": true,
-   "dirtyCells": [
-    "J13",
-    "K13"
-   ],
    "memo": "애플(현질)"
   },
   {
@@ -668,11 +655,6 @@
    "col": "U",
    "row": 13,
    "amount": 14100,
-   "dirty": true,
-   "dirtyCells": [
-    "U13",
-    "V13"
-   ],
    "memo": "쿠팡이츠 설향딸기"
   },
   {
@@ -682,11 +664,6 @@
    "col": "Q",
    "row": 14,
    "amount": 12200,
-   "dirty": true,
-   "dirtyCells": [
-    "Q14",
-    "R14"
-   ],
    "memo": "요기요 금도령 빨간찜닭 정식"
   },
   {
@@ -696,11 +673,6 @@
    "col": "S",
    "row": 14,
    "amount": 15780,
-   "dirty": true,
-   "dirtyCells": [
-    "S14",
-    "T14"
-   ],
    "memo": "쿠팡 호박고구마 외 1"
   },
   {
@@ -710,11 +682,6 @@
    "col": "J",
    "row": 15,
    "amount": 17000,
-   "dirty": true,
-   "dirtyCells": [
-    "J15",
-    "K15"
-   ],
    "memo": "애플(현질)"
   },
   {
@@ -724,11 +691,6 @@
    "col": "S",
    "row": 15,
    "amount": 12700,
-   "dirty": true,
-   "dirtyCells": [
-    "S15",
-    "T15"
-   ],
    "memo": "요기요 셀프 마라샹궈"
   },
   {
@@ -738,11 +700,6 @@
    "col": "Q",
    "row": 16,
    "amount": 14000,
-   "dirty": true,
-   "dirtyCells": [
-    "Q16",
-    "R16"
-   ],
    "memo": "쿠팡이츠 비빔냉면+숯불고기"
   },
   {
@@ -752,11 +709,6 @@
    "col": "S",
    "row": 16,
    "amount": 4600,
-   "dirty": true,
-   "dirtyCells": [
-    "S16",
-    "T16"
-   ],
    "memo": "쿠팡 샘표 비빔장"
   },
   {
@@ -766,11 +718,6 @@
    "col": "U",
    "row": 16,
    "amount": 3900,
-   "dirty": true,
-   "dirtyCells": [
-    "U16",
-    "V16"
-   ],
    "memo": "중앙식자재마트"
   },
   {
@@ -780,11 +727,6 @@
    "col": "W",
    "row": 16,
    "amount": 90900,
-   "dirty": true,
-   "dirtyCells": [
-    "W16",
-    "X16"
-   ],
    "memo": "포대유청단백질(WPI 2kg, 네이버쇼핑)"
   },
   {
@@ -794,11 +736,6 @@
    "col": "AI",
    "row": 14,
    "amount": 7900,
-   "dirty": true,
-   "dirtyCells": [
-    "AI14",
-    "AJ14"
-   ],
    "memo": "스터디카페(스킵먼데이)"
   },
   {
@@ -808,11 +745,6 @@
    "col": "AI",
    "row": 16,
    "amount": 149000,
-   "dirty": true,
-   "dirtyCells": [
-    "AI16",
-    "AJ16"
-   ],
    "memo": "스터디카페(스킵먼데이)"
   },
   {
@@ -822,11 +754,6 @@
    "col": "Q",
    "row": 17,
    "amount": 8900,
-   "dirty": true,
-   "dirtyCells": [
-    "Q17",
-    "R17"
-   ],
    "memo": "쿠팡이츠 제육덮밥"
   },
   {
@@ -836,11 +763,6 @@
    "col": "U",
    "row": 17,
    "amount": 3500,
-   "dirty": true,
-   "dirtyCells": [
-    "U17",
-    "V17"
-   ],
    "memo": "미인브레드"
   },
   {
@@ -850,11 +772,6 @@
    "col": "L",
    "row": 16,
    "amount": 7825,
-   "dirty": true,
-   "dirtyCells": [
-    "L16",
-    "M16"
-   ],
    "memo": "ChatGPT 구독료(12.15)",
    "realDate": "2026-12-15"
   },
@@ -865,11 +782,6 @@
    "col": "S",
    "row": 18,
    "amount": 13000,
-   "dirty": true,
-   "dirtyCells": [
-    "S18",
-    "T18"
-   ],
    "memo": "쿠팡이츠 전주 비빔라이스 버거 세트 외"
   },
   {
@@ -879,11 +791,6 @@
    "col": "Y",
    "row": 18,
    "amount": 5060,
-   "dirty": true,
-   "dirtyCells": [
-    "Y18",
-    "Z18"
-   ],
    "memo": "쿠팡 폴리그린 전자 체온계 2개"
   },
   {
@@ -892,11 +799,6 @@
    "cat": "생필품",
    "col": "Y",
    "row": 17,
-   "dirty": true,
-   "dirtyCells": [
-    "Y17",
-    "Z17"
-   ],
    "memo": "쿠팡 오쿠 올스텐 가열식 가습기(12.16)",
    "realDate": "2026-12-16",
    "amount": 59000
@@ -908,11 +810,6 @@
    "col": "S",
    "row": 19,
    "amount": 10900,
-   "dirty": true,
-   "dirtyCells": [
-    "S19",
-    "T19"
-   ],
    "memo": "쿠팡이츠 즈란소고기덮밥+미니마파두부"
   },
   {
@@ -922,11 +819,6 @@
    "col": "Y",
    "row": 19,
    "amount": 10670,
-   "dirty": true,
-   "dirtyCells": [
-    "Y19",
-    "Z19"
-   ],
    "memo": "쿠팡 메모리폼 허리베개"
   },
   {
@@ -936,11 +828,6 @@
    "col": "AA",
    "row": 19,
    "amount": 66000,
-   "dirty": true,
-   "dirtyCells": [
-    "AA19",
-    "AB19"
-   ],
    "memo": "일성 트루엘 주차비"
   },
   {
@@ -950,11 +837,6 @@
    "col": "Q",
    "row": 20,
    "amount": 13758,
-   "dirty": true,
-   "dirtyCells": [
-    "Q20",
-    "R20"
-   ],
    "memo": "쿠팡이츠 딸기 요거트 머랭 롤·호밀100%"
   },
   {
@@ -964,11 +846,6 @@
    "col": "S",
    "row": 20,
    "amount": 11700,
-   "dirty": true,
-   "dirtyCells": [
-    "S20",
-    "T20"
-   ],
    "memo": "배민 배달주문"
   },
   {
@@ -978,11 +855,6 @@
    "col": "Q",
    "row": 21,
    "amount": 11000,
-   "dirty": true,
-   "dirtyCells": [
-    "Q21",
-    "R21"
-   ],
    "memo": "쿠팡이츠 찹쌀 꿔바로우중"
   },
   {
@@ -992,11 +864,6 @@
    "col": "S",
    "row": 21,
    "amount": 27000,
-   "dirty": true,
-   "dirtyCells": [
-    "S21",
-    "T21"
-   ],
    "memo": "멘탄"
   },
   {
@@ -1006,11 +873,6 @@
    "col": "AA",
    "row": 21,
    "amount": 6000,
-   "dirty": true,
-   "dirtyCells": [
-    "AA21",
-    "AB21"
-   ],
    "memo": "주차권"
   },
   {
@@ -1020,11 +882,6 @@
    "col": "AA",
    "row": 20,
    "amount": 80000,
-   "dirty": true,
-   "dirtyCells": [
-    "AA20",
-    "AB20"
-   ],
    "memo": "주유(씨더블유창원사당)(12.19)",
    "realDate": "2026-12-19"
   },
@@ -1035,11 +892,6 @@
    "col": "AE",
    "row": 21,
    "amount": 20800,
-   "dirty": true,
-   "dirtyCells": [
-    "AE21",
-    "AF21"
-   ],
    "memo": "투썸플레이스"
   },
   {
@@ -1049,11 +901,6 @@
    "col": "AI",
    "row": 21,
    "amount": 40000,
-   "dirty": true,
-   "dirtyCells": [
-    "AI21",
-    "AJ21"
-   ],
    "memo": "에듀비"
   },
   {
@@ -1063,11 +910,6 @@
    "col": "AK",
    "row": 21,
    "amount": 55600,
-   "dirty": true,
-   "dirtyCells": [
-    "AK21",
-    "AL21"
-   ],
    "memo": "강데이즈 헤어(현아 실장)"
   },
   {
@@ -1077,11 +919,6 @@
    "col": "U",
    "row": 21,
    "amount": 19060,
-   "dirty": true,
-   "dirtyCells": [
-    "U21",
-    "V21"
-   ],
    "memo": "배민 배달주문"
   },
   {
@@ -1091,11 +928,6 @@
    "col": "Q",
    "row": 22,
    "amount": 13000,
-   "dirty": true,
-   "dirtyCells": [
-    "Q22",
-    "R22"
-   ],
    "memo": "더 랑고스"
   },
   {
@@ -1105,11 +937,6 @@
    "col": "AA",
    "row": 22,
    "amount": 3000,
-   "dirty": true,
-   "dirtyCells": [
-    "AA22",
-    "AB22"
-   ],
    "memo": "고터주차장"
   },
   {
@@ -1119,11 +946,6 @@
    "col": "AA",
    "row": 18,
    "amount": 4000,
-   "dirty": true,
-   "dirtyCells": [
-    "AA18",
-    "AB18"
-   ],
    "memo": "주차(용산구시설관리공단)(12.20)",
    "realDate": "2026-12-20"
   },
@@ -1134,11 +956,6 @@
    "col": "AE",
    "row": 22,
    "amount": 7900,
-   "dirty": true,
-   "dirtyCells": [
-    "AE22",
-    "AF22"
-   ],
    "memo": "콩카페 이태원점"
   },
   {
@@ -1148,11 +965,6 @@
    "col": "D",
    "row": 22,
    "amount": 33900,
-   "dirty": true,
-   "dirtyCells": [
-    "D22",
-    "E22"
-   ],
    "memo": "더 랑고스"
   },
   {
@@ -1162,11 +974,6 @@
    "col": "U",
    "row": 22,
    "amount": 9100,
-   "dirty": true,
-   "dirtyCells": [
-    "U22",
-    "V22"
-   ],
    "memo": "더빈마켓"
   },
   {
@@ -1176,11 +983,6 @@
    "col": "S",
    "row": 23,
    "amount": 17500,
-   "dirty": true,
-   "dirtyCells": [
-    "S23",
-    "T23"
-   ],
    "memo": "쿠팡이츠 푹소스 더블 팩 루이지애나 치킨샌드위치 세트"
   },
   {
@@ -1190,11 +992,6 @@
    "col": "U",
    "row": 23,
    "amount": 27950,
-   "dirty": true,
-   "dirtyCells": [
-    "U23",
-    "V23"
-   ],
    "memo": "쿠팡 닥터유 단백질칩 외 3"
   },
   {
@@ -1204,11 +1001,6 @@
    "col": "Y",
    "row": 23,
    "amount": 20450,
-   "dirty": true,
-   "dirtyCells": [
-    "Y23",
-    "Z23"
-   ],
    "memo": "쿠팡 브리타 정수기 필터 3p"
   },
   {
@@ -1218,11 +1010,6 @@
    "col": "AC",
    "row": 23,
    "amount": 18710,
-   "dirty": true,
-   "dirtyCells": [
-    "AC23",
-    "AD23"
-   ],
    "memo": "크리스마스 선물(미니트리)"
   },
   {
@@ -1232,11 +1019,6 @@
    "col": "B",
    "row": 23,
    "amount": 9100,
-   "dirty": true,
-   "dirtyCells": [
-    "B23",
-    "C23"
-   ],
    "memo": "붕어빵·순대"
   },
   {
@@ -1246,11 +1028,6 @@
    "col": "AA",
    "row": 23,
    "amount": 21600,
-   "dirty": true,
-   "dirtyCells": [
-    "AA23",
-    "AB23"
-   ],
    "memo": "아이파킹 주차비"
   },
   {
@@ -1260,11 +1037,6 @@
    "col": "S",
    "row": 24,
    "amount": 20400,
-   "dirty": true,
-   "dirtyCells": [
-    "S24",
-    "T24"
-   ],
    "memo": "요기요 슈프림 양념치킨"
   },
   {
@@ -1274,11 +1046,6 @@
    "col": "Y",
    "row": 24,
    "amount": 15460,
-   "dirty": true,
-   "dirtyCells": [
-    "Y24",
-    "Z24"
-   ],
    "memo": "쿠팡 세타필 바디워시 1L"
   },
   {
@@ -1288,11 +1055,6 @@
    "col": "AE",
    "row": 24,
    "amount": 3700,
-   "dirty": true,
-   "dirtyCells": [
-    "AE24",
-    "AF24"
-   ],
    "memo": "메가MGC커피"
   },
   {
@@ -1302,11 +1064,6 @@
    "col": "L",
    "row": 25,
    "amount": 24834,
-   "dirty": true,
-   "dirtyCells": [
-    "L25",
-    "M25"
-   ],
    "memo": "클로드프로"
   },
   {
@@ -1316,11 +1073,6 @@
    "col": "AA",
    "row": 24,
    "amount": 24100,
-   "dirty": true,
-   "dirtyCells": [
-    "AA24",
-    "AB24"
-   ],
    "memo": "아이파킹 주차비"
   },
   {
@@ -1330,11 +1082,6 @@
    "col": "S",
    "row": 25,
    "amount": 16984,
-   "dirty": true,
-   "dirtyCells": [
-    "S25",
-    "T25"
-   ],
    "memo": "쿠팡이츠 오리지널치킨 5조각·트위스터세트"
   },
   {
@@ -1343,11 +1090,6 @@
    "cat": "생필품",
    "col": "Y",
    "row": 25,
-   "dirty": true,
-   "dirtyCells": [
-    "Y25",
-    "Z25"
-   ],
    "memo": "쿠팡 휴대폰 스트랩 연결 고리 외 1(부분취소 반영)",
    "amount": 4980
   },
@@ -1358,11 +1100,6 @@
    "col": "AA",
    "row": 25,
    "amount": 23500,
-   "dirty": true,
-   "dirtyCells": [
-    "AA25",
-    "AB25"
-   ],
    "memo": "아이파킹 주차비"
   },
   {
@@ -1372,11 +1109,6 @@
    "col": "Y",
    "row": 22,
    "amount": 27500,
-   "dirty": true,
-   "dirtyCells": [
-    "Y22",
-    "Z22"
-   ],
    "memo": "메가라운지약국(12.23)",
    "realDate": "2026-12-23"
   },
@@ -1387,11 +1119,6 @@
    "col": "Y",
    "row": 21,
    "amount": 6990,
-   "dirty": true,
-   "dirtyCells": [
-    "Y21",
-    "Z21"
-   ],
    "memo": "쿠팡 하이드로콜로이드 습윤밴드(12.23)",
    "realDate": "2026-12-23"
   },
@@ -1402,11 +1129,6 @@
    "col": "D",
    "row": 25,
    "amount": 36000,
-   "dirty": true,
-   "dirtyCells": [
-    "D25",
-    "E25"
-   ],
    "memo": "보나비"
   },
   {
@@ -1416,11 +1138,6 @@
    "col": "AC",
    "row": 25,
    "amount": 28000,
-   "dirty": true,
-   "dirtyCells": [
-    "AC25",
-    "AD25"
-   ],
    "memo": "놀유니버스(데이트 티켓)"
   },
   {
@@ -1430,11 +1147,6 @@
    "col": "D",
    "row": 26,
    "amount": 7500,
-   "dirty": true,
-   "dirtyCells": [
-    "D26",
-    "E26"
-   ],
    "memo": "아이갓에브리씽 강동"
   },
   {
@@ -1444,11 +1156,6 @@
    "col": "Q",
    "row": 26,
    "amount": 23700,
-   "dirty": true,
-   "dirtyCells": [
-    "Q26",
-    "R26"
-   ],
    "memo": "쿠팡이츠 아르도르·모르타델라 피스타치오"
   },
   {
@@ -1458,11 +1165,6 @@
    "col": "S",
    "row": 26,
    "amount": 17290,
-   "dirty": true,
-   "dirtyCells": [
-    "S26",
-    "T26"
-   ],
    "memo": "쿠팡 깐마늘·부라타치즈·생크림"
   },
   {
@@ -1472,11 +1174,6 @@
    "col": "U",
    "row": 26,
    "amount": 6740,
-   "dirty": true,
-   "dirtyCells": [
-    "U26",
-    "V26"
-   ],
    "memo": "중앙식자재마트"
   },
   {
@@ -1486,11 +1183,6 @@
    "col": "AA",
    "row": 26,
    "amount": 3000,
-   "dirty": true,
-   "dirtyCells": [
-    "AA26",
-    "AB26"
-   ],
    "memo": "강동아트센터 주차비(강동문화재단)"
   },
   {
@@ -1500,11 +1192,6 @@
    "col": "AA",
    "row": 17,
    "amount": 3600,
-   "dirty": true,
-   "dirtyCells": [
-    "AA17",
-    "AB17"
-   ],
    "memo": "롯데월드몰 주차비(12.24)",
    "realDate": "2026-12-24"
   },
@@ -1515,11 +1202,6 @@
    "col": "AE",
    "row": 26,
    "amount": 66130,
-   "dirty": true,
-   "dirtyCells": [
-    "AE26",
-    "AF26"
-   ],
    "memo": "일리 에티오피아 캡슐커피 100개입(쿠팡)"
   },
   {
@@ -1529,11 +1211,6 @@
    "col": "Q",
    "row": 25,
    "amount": 38700,
-   "dirty": true,
-   "dirtyCells": [
-    "Q25",
-    "R25"
-   ],
    "memo": "롯데월드몰 식사(12.24)",
    "realDate": "2026-12-24"
   },
@@ -1544,11 +1221,6 @@
    "col": "Q",
    "row": 24,
    "amount": 25080,
-   "dirty": true,
-   "dirtyCells": [
-    "Q24",
-    "R24"
-   ],
    "memo": "B마트 살치살 스테이크용 200g×2(12.24)",
    "realDate": "2026-12-24"
   },
@@ -1559,11 +1231,6 @@
    "col": "Q",
    "row": 27,
    "amount": 15000,
-   "dirty": true,
-   "dirtyCells": [
-    "Q27",
-    "R27"
-   ],
    "memo": "쿠팡이츠 떡볶이 탕수육"
   },
   {
@@ -1573,11 +1240,6 @@
    "col": "S",
    "row": 27,
    "amount": 5130,
-   "dirty": true,
-   "dirtyCells": [
-    "S27",
-    "T27"
-   ],
    "memo": "쿠팡 통흑후추밀"
   },
   {
@@ -1587,11 +1249,6 @@
    "col": "J",
    "row": 27,
    "amount": 5166,
-   "dirty": true,
-   "dirtyCells": [
-    "J27",
-    "K27"
-   ],
    "memo": "Xsolla(SpaceArmada)(12.26)",
    "realDate": "2026-12-26"
   },
@@ -1602,11 +1259,6 @@
    "col": "U",
    "row": 27,
    "amount": 17000,
-   "dirty": true,
-   "dirtyCells": [
-    "U27",
-    "V27"
-   ],
    "memo": "중앙식자재마트"
   },
   {
@@ -1616,11 +1268,6 @@
    "col": "S",
    "row": 28,
    "amount": 19100,
-   "dirty": true,
-   "dirtyCells": [
-    "S28",
-    "T28"
-   ],
    "memo": "쿠팡이츠 리얼페페로니·코카콜라 제로 1.25L"
   }
  ],
@@ -2116,11 +1763,5 @@
    "memo": "네이버페이 즉시적립",
    "sourceType": "nonpurchase"
   }
- ],
- "cleared": [
-  [
-   "Y",
-   22
-  ]
  ]
 }
