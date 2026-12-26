@@ -325,7 +325,7 @@
    "col": "H",
    "row": 38,
    "undated": true,
-   "memo": "N포인트 사용 -106,451",
+   "memo": "N포인트 사용 -116,334",
    "dirty": true,
    "dirtyCells": [
     "I38"
@@ -1343,13 +1343,13 @@
    "cat": "생필품",
    "col": "Y",
    "row": 25,
-   "amount": 10880,
    "dirty": true,
    "dirtyCells": [
     "Y25",
     "Z25"
    ],
-   "memo": "쿠팡 휴대폰 스트랩 연결 고리 외 1"
+   "memo": "쿠팡 휴대폰 스트랩 연결 고리 외 1(부분취소 반영)",
+   "amount": 4980
   },
   {
    "date": "2026-12-23",
@@ -1579,6 +1579,49 @@
     "T27"
    ],
    "memo": "쿠팡 통흑후추밀"
+  },
+  {
+   "date": "2026-12-25",
+   "side": "me",
+   "cat": "여가,식비정산",
+   "col": "J",
+   "row": 27,
+   "amount": 5166,
+   "dirty": true,
+   "dirtyCells": [
+    "J27",
+    "K27"
+   ],
+   "memo": "Xsolla(SpaceArmada)(12.26)",
+   "realDate": "2026-12-26"
+  },
+  {
+   "date": "2026-12-25",
+   "side": "mom",
+   "cat": "간식",
+   "col": "U",
+   "row": 27,
+   "amount": 17000,
+   "dirty": true,
+   "dirtyCells": [
+    "U27",
+    "V27"
+   ],
+   "memo": "중앙식자재마트"
+  },
+  {
+   "date": "2026-12-26",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 28,
+   "amount": 19100,
+   "dirty": true,
+   "dirtyCells": [
+    "S28",
+    "T28"
+   ],
+   "memo": "쿠팡이츠 리얼페페로니·코카콜라 제로 1.25L"
   }
  ],
  "extra": {
@@ -1590,6 +1633,13 @@
   "mom": 127967
  },
  "points": [
+  {
+   "date": "2026-12-26",
+   "cat": "사용",
+   "amount": -9883,
+   "memo": "Xsolla /SpaceArmada",
+   "sourceType": "nonpurchase"
+  },
   {
    "date": "2026-12-24",
    "cat": "적립",
