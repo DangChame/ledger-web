@@ -1269,6 +1269,90 @@
    "row": 28,
    "amount": 19100,
    "memo": "쿠팡이츠 리얼페페로니·코카콜라 제로 1.25L"
+  },
+  {
+   "date": "2026-12-26",
+   "side": "mom",
+   "cat": "커피,티",
+   "col": "AE",
+   "row": 28,
+   "amount": 16200,
+   "dirty": true,
+   "dirtyCells": [
+    "AE28",
+    "AF28"
+   ],
+   "memo": "쿠팡이츠 아메리카노·버터가 쫀득해떡"
+  },
+  {
+   "date": "2026-12-26",
+   "side": "mom",
+   "cat": "차량",
+   "col": "AA",
+   "row": 28,
+   "amount": 24400,
+   "dirty": true,
+   "dirtyCells": [
+    "AA28",
+    "AB28"
+   ],
+   "memo": "아이파킹 주차비"
+  },
+  {
+   "date": "2026-12-27",
+   "side": "mom",
+   "cat": "점심",
+   "col": "Q",
+   "row": 29,
+   "amount": 4180,
+   "dirty": true,
+   "dirtyCells": [
+    "Q29",
+    "R29"
+   ],
+   "memo": "중앙식자재마트"
+  },
+  {
+   "date": "2026-12-27",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 29,
+   "amount": 12000,
+   "dirty": true,
+   "dirtyCells": [
+    "S29",
+    "T29"
+   ],
+   "memo": "쿠팡이츠 황금올리브치킨속안심·BBQ뿜치킹 시즈닝"
+  },
+  {
+   "date": "2026-12-27",
+   "side": "mom",
+   "cat": "차량",
+   "col": "AA",
+   "row": 29,
+   "amount": 80000,
+   "dirty": true,
+   "dirtyCells": [
+    "AA29",
+    "AB29"
+   ],
+   "memo": "주유(한유에너지행운주유소)"
+  },
+  {
+   "date": "2026-12-27",
+   "side": "mom",
+   "cat": "커피,티",
+   "col": "AE",
+   "row": 29,
+   "amount": 4000,
+   "dirty": true,
+   "dirtyCells": [
+    "AE29",
+    "AF29"
+   ],
+   "memo": "메가MGC커피"
   }
  ],
  "extra": {
