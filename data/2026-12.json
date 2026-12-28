@@ -1367,6 +1367,34 @@
     "AD30"
    ],
    "memo": "짐박스1년(1/3)"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "mom",
+   "cat": "교육",
+   "col": "AI",
+   "row": 30,
+   "amount": 270000,
+   "dirty": true,
+   "dirtyCells": [
+    "AI30",
+    "AJ30"
+   ],
+   "memo": "옵티멈 스터디카페"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "mom",
+   "cat": "생필품",
+   "col": "Y",
+   "row": 30,
+   "amount": 4160,
+   "dirty": true,
+   "dirtyCells": [
+    "Y30",
+    "Z30"
+   ],
+   "memo": "쿠팡(구연산)"
   }
  ],
  "extra": {
