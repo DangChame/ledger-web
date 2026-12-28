@@ -295,6 +295,20 @@
    "fixed": true,
    "undated": true,
    "amount": 14310
+  },
+  {
+   "date": "2027-01-28",
+   "side": "mom",
+   "cat": "여가",
+   "col": "AC",
+   "row": 30,
+   "amount": 132167,
+   "dirty": true,
+   "dirtyCells": [
+    "AC30",
+    "AD30"
+   ],
+   "memo": "짐박스1년(2/3)"
   }
  ],
  "extra": {
