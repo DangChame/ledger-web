@@ -1395,6 +1395,77 @@
     "Z30"
    ],
    "memo": "쿠팡(구연산)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "mom",
+   "cat": "교육",
+   "col": "AI",
+   "row": 31,
+   "amount": 75000,
+   "dirty": true,
+   "dirtyCells": [
+    "AI31",
+    "AJ31"
+   ],
+   "memo": "에듀비"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "mom",
+   "cat": "커피,티",
+   "col": "AE",
+   "row": 31,
+   "amount": 20240,
+   "dirty": true,
+   "dirtyCells": [
+    "AE31",
+    "AF31"
+   ],
+   "memo": "쿠팡(베질루르 실론티 홍차)"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 31,
+   "amount": 12000,
+   "dirty": true,
+   "dirtyCells": [
+    "S31",
+    "T31"
+   ],
+   "memo": "쿠팡이츠 통다리살 치킨버거 세트"
+  },
+  {
+   "date": "2026-12-28",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 30,
+   "amount": 11000,
+   "dirty": true,
+   "dirtyCells": [
+    "S30",
+    "T30"
+   ],
+   "memo": "쿠팡이츠 스틱류+단호박스프(12.29)",
+   "realDate": "2026-12-29"
+  },
+  {
+   "date": "2026-12-29",
+   "side": "mom",
+   "cat": "간식",
+   "col": "U",
+   "row": 31,
+   "amount": 11400,
+   "dirty": true,
+   "dirtyCells": [
+    "U31",
+    "V31"
+   ],
+   "memo": "쿠팡(졸음번쩍껌)"
   }
  ],
  "extra": {
