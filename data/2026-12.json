@@ -806,15 +806,6 @@
   {
    "date": "2026-12-17",
    "side": "mom",
-   "cat": "저녁",
-   "col": "S",
-   "row": 19,
-   "amount": 10900,
-   "memo": "쿠팡이츠 즈란소고기덮밥+미니마파두부"
-  },
-  {
-   "date": "2026-12-17",
-   "side": "mom",
    "cat": "생필품",
    "col": "Y",
    "row": 19,
@@ -1480,6 +1471,34 @@
     "E31"
    ],
    "memo": "하은생일선물"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "mom",
+   "cat": "점심",
+   "col": "Q",
+   "row": 32,
+   "amount": 11500,
+   "dirty": true,
+   "dirtyCells": [
+    "Q32",
+    "R32"
+   ],
+   "memo": "쿠팡이츠 경양식 돈까스 도시락"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "mom",
+   "cat": "생필품",
+   "col": "Y",
+   "row": 32,
+   "amount": 20630,
+   "dirty": true,
+   "dirtyCells": [
+    "Y32",
+    "Z32"
+   ],
+   "memo": "쿠팡(센카 클렌징폼)"
   }
  ],
  "extra": {
@@ -1974,5 +1993,11 @@
    "memo": "네이버페이 즉시적립",
    "sourceType": "nonpurchase"
   }
+ ],
+ "cleared": [
+  [
+   "S",
+   19
+  ]
  ]
 }
