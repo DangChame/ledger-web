@@ -1499,6 +1499,34 @@
     "Z32"
    ],
    "memo": "쿠팡(센카 클렌징폼)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 33,
+   "amount": 13330,
+   "dirty": true,
+   "dirtyCells": [
+    "S33",
+    "T33"
+   ],
+   "memo": "쿠팡 깻잎순 된장무침·취나물볶음·무생채"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "mom",
+   "cat": "간식",
+   "col": "U",
+   "row": 33,
+   "amount": 5600,
+   "dirty": true,
+   "dirtyCells": [
+    "U33",
+    "V33"
+   ],
+   "memo": "쿠팡 포카치아(냉동)"
   }
  ],
  "extra": {
