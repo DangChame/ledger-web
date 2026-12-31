@@ -321,7 +321,11 @@
    "col": "H",
    "row": 38,
    "undated": true,
-   "memo": "N포인트 사용 -116,334"
+   "memo": "N포인트 사용 -149,451",
+   "dirty": true,
+   "dirtyCells": [
+    "I38"
+   ]
   },
   {
    "date": "2026-12-01",
@@ -1527,6 +1531,35 @@
     "V33"
    ],
    "memo": "쿠팡 포카치아(냉동)"
+  },
+  {
+   "date": "2026-12-30",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 32,
+   "amount": 12200,
+   "dirty": true,
+   "dirtyCells": [
+    "S32",
+    "T32"
+   ],
+   "memo": "쿠팡이츠 파덕 한그릇 한상(12.31)",
+   "realDate": "2026-12-31"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "mom",
+   "cat": "간식",
+   "col": "W",
+   "row": 33,
+   "amount": 15500,
+   "dirty": true,
+   "dirtyCells": [
+    "W33",
+    "X33"
+   ],
+   "memo": "쿠팡이츠 두바이 쫀득쿠키"
   }
  ],
  "extra": {
@@ -1538,6 +1571,13 @@
   "mom": 127967
  },
  "points": [
+  {
+   "date": "2026-12-31",
+   "cat": "사용",
+   "amount": -33117,
+   "memo": "유이즈케이크",
+   "sourceType": "nonpurchase"
+  },
   {
    "date": "2026-12-26",
    "cat": "사용",
