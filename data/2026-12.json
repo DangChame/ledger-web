@@ -1560,6 +1560,48 @@
     "X33"
    ],
    "memo": "쿠팡이츠 두바이 쫀득쿠키"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "me",
+   "cat": "여가,식비정산",
+   "col": "J",
+   "row": 33,
+   "amount": 3000,
+   "dirty": true,
+   "dirtyCells": [
+    "J33",
+    "K33"
+   ],
+   "memo": "토이즈팝 벤처타운점 1,000×3"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "me",
+   "cat": "데이트",
+   "col": "D",
+   "row": 33,
+   "amount": 62883,
+   "dirty": true,
+   "dirtyCells": [
+    "D33",
+    "E33"
+   ],
+   "memo": "유이즈케이크(하은생일)"
+  },
+  {
+   "date": "2026-12-31",
+   "side": "me",
+   "cat": "데이트",
+   "col": "F",
+   "row": 33,
+   "amount": 3000,
+   "dirty": true,
+   "dirtyCells": [
+    "F33",
+    "G33"
+   ],
+   "memo": "유이즈케이크(하은생일) 추가금"
   }
  ],
  "extra": {
