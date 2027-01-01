@@ -309,6 +309,34 @@
     "AD30"
    ],
    "memo": "짐박스1년(2/3)"
+  },
+  {
+   "date": "2027-01-01",
+   "side": "me",
+   "cat": "여가,식비정산",
+   "col": "J",
+   "row": 3,
+   "amount": 15063,
+   "dirty": true,
+   "dirtyCells": [
+    "J3",
+    "K3"
+   ],
+   "memo": "Xsolla(SpaceArmada)"
+  },
+  {
+   "date": "2027-01-01",
+   "side": "mom",
+   "cat": "점심",
+   "col": "Q",
+   "row": 3,
+   "amount": 15000,
+   "dirty": true,
+   "dirtyCells": [
+    "Q3",
+    "R3"
+   ],
+   "memo": "쿠팡이츠 오리지널 하프더즌 대박날거양"
   }
  ],
  "extra": {
