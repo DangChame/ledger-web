@@ -129,10 +129,14 @@
    "cat": "이외",
    "col": "N",
    "row": 15,
-   "amount": null,
-   "pending": true,
-   "memo": "톨비체크(8월)",
-   "fixed": true
+   "memo": "톨비체크(11월)",
+   "fixed": true,
+   "amount": 1900,
+   "dirty": true,
+   "dirtyCells": [
+    "N15",
+    "O15"
+   ]
   },
   {
    "date": "2026-12-14",
@@ -149,10 +153,14 @@
    "cat": "이외",
    "col": "N",
    "row": 16,
-   "amount": null,
-   "pending": true,
-   "memo": "톨비신용(8월)",
-   "fixed": true
+   "memo": "톨비신용(11월)",
+   "fixed": true,
+   "amount": 47200,
+   "dirty": true,
+   "dirtyCells": [
+    "N16",
+    "O16"
+   ]
   },
   {
    "date": "2026-12-15",
@@ -1602,6 +1610,20 @@
     "G33"
    ],
    "memo": "유이즈케이크(하은생일) 추가금"
+  },
+  {
+   "date": "2026-12-17",
+   "side": "mom",
+   "cat": "저녁",
+   "col": "S",
+   "row": 19,
+   "amount": 10900,
+   "dirty": true,
+   "dirtyCells": [
+    "S19",
+    "T19"
+   ],
+   "memo": "쿠팡이츠 즈란소고기덮밥+미니마파두부"
   }
  ],
  "extra": {
@@ -2103,11 +2125,5 @@
    "memo": "네이버페이 즉시적립",
    "sourceType": "nonpurchase"
   }
- ],
- "cleared": [
-  [
-   "S",
-   19
-  ]
  ]
 }

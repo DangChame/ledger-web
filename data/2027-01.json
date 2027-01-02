@@ -122,8 +122,12 @@
    "row": 15,
    "amount": null,
    "pending": true,
-   "memo": "톨비체크(8월)",
-   "fixed": true
+   "memo": "톨비체크(12월)",
+   "fixed": true,
+   "dirty": true,
+   "dirtyCells": [
+    "O15"
+   ]
   },
   {
    "date": "2027-01-14",
@@ -142,8 +146,12 @@
    "row": 16,
    "amount": null,
    "pending": true,
-   "memo": "톨비신용(8월)",
-   "fixed": true
+   "memo": "톨비신용(12월)",
+   "fixed": true,
+   "dirty": true,
+   "dirtyCells": [
+    "O16"
+   ]
   },
   {
    "date": "2027-01-15",
@@ -337,10 +345,37 @@
     "R3"
    ],
    "memo": "쿠팡이츠 오리지널 하프더즌 대박날거양"
+  },
+  {
+   "date": null,
+   "side": "me",
+   "cat": "생필품, 이동",
+   "col": "H",
+   "row": 37,
+   "undated": true,
+   "memo": "N포인트 적립 +0",
+   "dirty": true,
+   "dirtyCells": [
+    "I37"
+   ]
+  },
+  {
+   "date": null,
+   "side": "me",
+   "cat": "생필품, 이동",
+   "col": "H",
+   "row": 38,
+   "undated": true,
+   "memo": "N포인트 사용 -0",
+   "dirty": true,
+   "dirtyCells": [
+    "I38"
+   ]
   }
  ],
  "extra": {
   "I37": "N포인트 적립 +0",
   "I38": "N포인트 사용 -0"
- }
+ },
+ "points": []
 }
