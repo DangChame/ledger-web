@@ -57,7 +57,8 @@
     catch (err) { $("#days").innerHTML = `<p class="empty">불러오지 못했어요 (${esc(err.message)})</p>`; return; }
 
     const isPt = (e) => e.undated && /N포인트/.test(e.memo || "");  // I37/I38 포인트 누적 메모
-    const pts = (data.points || []).map(e => ({...e, side:"pt"}));
+    const hasPoints = Array.isArray(data.points);
+    const pts = hasPoints ? data.points.map(e => ({...e, side:"pt"})) : [];
     const pointMode = st.side === "pt";
 
     const all = data.entries.filter((e) => !isPt(e));
@@ -71,7 +72,7 @@
     const pointCats = ["적립", "사용"].map(cat => ({
       cat, key: cat, side: "pt", t: sum(pts.filter(e => e.cat.startsWith(cat)))
     }));
-    const value = c => c.side === "pt" ? (pts.length ? pointText(c.t) : "미확인") : won(c.t);
+    const value = c => c.side === "pt" ? (hasPoints ? pointText(c.t) : "미확인") : won(c.t);
     // 요약
     const pMe = tAll > 0 ? Math.max(0, (tMe / tAll) * 100) : 0;
     $("#summary").innerHTML = `
@@ -158,7 +159,7 @@
     $("#days").innerHTML = all_k.length || groups.has("zz")
       ? past.map(block).join("") +
         (future.length ? `<div class="sect">이번 달 예정 · ${won(futSum)}</div>` + future.map(block).join("") : "")
-      : `<p class="empty">${pointMode && !pts.length ? "포인트 내역 미확인" : q || st.cat ? "맞는 내역이 없어요" : "내역 없음"}</p>`;
+      : `<p class="empty">${pointMode && !hasPoints ? "포인트 내역 미확인" : pointMode && !pts.length ? "포인트 내역 없음" : q || st.cat ? "맞는 내역이 없어요" : "내역 없음"}</p>`;
 
     $("#foot").textContent = st.updated ? `마지막 갱신 ${st.updated.replace("T", " ")}` : "";
   }

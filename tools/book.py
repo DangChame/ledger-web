@@ -171,6 +171,10 @@ def cmd_set(sheet, pairs):
             if e.get("amount") is None and not e.get("pending") and not e.get("amountNote") and not e.get("memo"):
                 d["entries"].remove(e)
                 d.setdefault("cleared", []).append([acol, row])  # 엑셀에서도 지울 칸
+            elif "cleared" in d:
+                d["cleared"] = [x for x in d["cleared"] if x != [acol, row]]
+                if not d["cleared"]:
+                    d.pop("cleared", None)
         else:
             d.setdefault("extra", {})[f"{col}{row}"] = val
             dirty = d.setdefault("extraDirty", [])
@@ -205,6 +209,11 @@ def cmd_newmonth(target=None):
             keep = dict(e)
             if "관리비" in memo:
                 keep["memo"] = re.sub(r"\d+월관리비(?:\([^)]*\))?", f"{m}월관리비", memo)
+            elif re.search(r"톨비(?:체크|신용)\(\d+월\)", memo):
+                keep["memo"] = re.sub(r"(톨비(?:체크|신용))\(\d+월\)", rf"\g<1>({m}월)", memo)
+                keep["amount"] = None
+                keep["pending"] = True
+                keep.pop("amountNote", None)
         else:
             im = INSTALL.search(memo)
             if im and int(im.group(1)) < int(im.group(2)):
